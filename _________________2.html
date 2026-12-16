@@ -1,0 +1,303 @@
+<!DOCTYPE html><html lang="fa" dir="rtl"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>مدیریت دسترسی‌ها — گاماج | گروه آموزشی مشاوره‌ای جوادیان</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="9b6d1b969f84b710===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'electric-blue': '#2563EB',
+        'sky-blue': '#339BFB',
+        'deep-navy': '#172554',
+        'royal-purple': '#620A9A',
+        'midnight-bg': '#080D1A',
+        'crisp-white': '#FFFFFF',
+        'slate-light': '#F1F5F9',
+        'primary': '#2563EB',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#002A78',
+        'on-primary-container': '#DBE1FF',
+        'secondary': '#172554',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#202D5D',
+        'on-secondary-container': '#DCE1FF',
+        'tertiary': '#620A9A',
+        'on-tertiary': '#FFFFFF',
+        'tertiary-container': '#4C007B',
+        'on-tertiary-container': '#F2DAFF',
+        'sky': '#339BFB',
+        'on-sky': '#001C37',
+        'surface': '#080D1A',
+        'on-surface': '#F1F5F9',
+        'surface-container-low': '#0F1526',
+        'on-surface-container-low': '#F1F5F9',
+        'surface-container': '#161B29',
+        'on-surface-container': '#F1F5F9',
+        'surface-container-high': '#1E2538',
+        'on-surface-container-high': '#FFFFFF',
+        'on-surface-muted': '#A6ABBD',
+        'outline': '#424656',
+        'outline-variant': '#2B303E',
+        'success': '#16A34A',
+        'on-success': '#002109',
+        'success-text': '#43C265',
+        'warning': '#F59E0B',
+        'on-warning': '#2A1700',
+        'warning-text': '#FFB95F',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-text': '#FF897D',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        '2xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Vazirmatn"', 'sans-serif'],
+        'headline': ['"Vazirmatn"', 'sans-serif'],
+        'title': ['"Vazirmatn"', 'sans-serif'],
+        'body': ['"Vazirmatn"', 'sans-serif'],
+        'label': ['"Vazirmatn"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '48px', letterSpacing: '0px', fontWeight: '800' }],
+        'display-lg-mobile': ['28px', { lineHeight: '38px', letterSpacing: '0px', fontWeight: '800' }],
+        'headline-lg': ['28px', { lineHeight: '38px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['15px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300..900&amp;display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script>document.addEventListener('DOMContentLoaded', () => lucide.createIcons());</script>
+  <style>[hidden] { display: none !important; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-primary selection:text-on-primary">
+  <div class="relative min-h-screen w-full flex flex-col lg:flex-row">
+    <div aria-hidden="true" class="pointer-events-none fixed inset-0 overflow-hidden">
+      <img src="https://lh3.googleusercontent.com/aida/ALJJyrCk8C1qjydN40uc0ErPixOm_zdnsrlur7cdlPielbc-nh6KdRGaz6NuZp-DPVBYXxhV-erbCJJ8yfCmZfbzwEmxzkm16peNdfMS8TMkAUxIQf6SVuYuem-jdAMP1DUdh590hcAIOj4ysGPzeE1zbPIUvniXvNFaqlHhejMPK1BzPfkpEVjmnRxxDPcB1JE09-S9QOabie2eiDYDjq22T52sRO9vxbWNVD-STwYtMJmv3IzHYgoc_4Wa" alt class="w-full h-full object-cover opacity-30" data-stitch-original-src="e35db3d3428fc1e8===../../images/gamaj_dark_bg.jpg">
+      <div class="absolute inset-0 bg-surface/70"></div>
+    </div>
+
+    <!-- Persistent Admin Sidebar (Shell Parity) -->
+    <aside class="relative z-20 w-full lg:w-72 shrink-0 bg-surface-container-low/95 backdrop-blur-xl border-b lg:border-b-0 lg:border-l border-outline-variant p-gutter-lg flex flex-col justify-between gap-gutter-lg min-h-fit lg:min-h-screen">
+      <div class="flex flex-col gap-gutter-xl">
+        <div class="flex items-center gap-gutter-sm">
+          <div class="w-10 h-10 rounded-md bg-crisp-white p-1 flex items-center justify-center shadow-lg shadow-tertiary/25 shrink-0">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrContXszn7XnVrQ609g0ThM55R0v497pBpSJuD7eTxmgrQfWlp5vtYoemFI52ZHhHj1hbf_ZnKsRxMftw9R6ZamWMXK_AQQ1JIdGCmNAfwUW5wucl3fhvRjObU7IolZG9Y9l6n5vWcpXY_UmuCYdsbuHS7Pfz2bwaIqnMrCY9cEV8ufjIM37AuUsBbAWUb20KlIuf1hjEXGSqrsNrfepzhlaNnv0zCvxavixCGCO1pLrMjmXgFiCqRNI0z5" alt="لوگوی گاماج" class="w-full h-full object-contain" data-stitch-original-src="f5aca0fadf6fedcd===../../uploads/gamaj-graduation-emblem-718395.png">
+          </div>
+          <div class="flex flex-col">
+            <span data-design-text-token="title-md" class="font-title text-title-md text-crisp-white">گاماج — پنل مدیر</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md text-on-tertiary-container">گروه آموزشی مشاوره‌ای جوادیان</span>
+          </div>
+        </div>
+
+        <nav aria-label="منوی پنل مدیریت" class="flex flex-col gap-gutter-xs">
+          <a href="../admin-dashboard/AdminDashboard.html" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm min-h-11 rounded text-on-surface-muted hover:bg-surface-container hover:text-crisp-white font-label text-label-lg transition-colors duration-state-change">
+            <i data-lucide="layout-dashboard" class="w-5 h-5"></i>
+            <span data-design-text-token="label-lg">داشبورد مدیریت</span>
+          </a>
+          <a href="../admin-cms/AdminCms.html" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm min-h-11 rounded text-on-surface-muted hover:bg-surface-container hover:text-crisp-white font-label text-label-lg transition-colors duration-state-change">
+            <i data-lucide="file-edit" class="w-5 h-5"></i>
+            <span data-design-text-token="label-lg">مدیریت محتوای سایت</span>
+          </a>
+          <a href="../admin-users/AdminUsers.html" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm min-h-11 rounded text-on-surface-muted hover:bg-surface-container hover:text-crisp-white font-label text-label-lg transition-colors duration-state-change">
+            <i data-lucide="users" class="w-5 h-5"></i>
+            <span data-design-text-token="label-lg">مدیریت کاربران و نقش‌ها</span>
+          </a>
+          <a href="../admin-permissions/AdminPermissions.html" aria-current="page" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm min-h-11 rounded bg-secondary text-on-secondary border border-primary/40 font-label text-label-lg">
+            <i data-lucide="shield-check" class="w-5 h-5 text-sky"></i>
+            <span data-design-text-token="label-lg">مدیریت دسترسی‌ها</span>
+          </a>
+          <a href="../admin-audit-log/AdminAuditLog.html" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm min-h-11 rounded text-on-surface-muted hover:bg-surface-container hover:text-crisp-white font-label text-label-lg transition-colors duration-state-change">
+            <i data-lucide="history" class="w-5 h-5"></i>
+            <span data-design-text-token="label-lg">تاریخچه تغییرات</span>
+          </a>
+        </nav>
+      </div>
+
+      <div class="flex flex-col gap-gutter-md pt-gutter-md border-t border-outline-variant">
+        <div class="rounded-lg bg-surface-container/80 border border-outline-variant p-gutter-md flex items-center gap-gutter-sm">
+          <div class="w-10 h-10 rounded-full bg-tertiary-container text-on-tertiary-container flex items-center justify-center font-title text-title-md shrink-0">
+            مک
+          </div>
+          <div class="flex flex-col min-w-0">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg text-crisp-white truncate">مهندس کیانی</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md text-sky truncate">Super Admin</span>
+          </div>
+        </div>
+        <a href="../admin-login/AdminLogin.html" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-xs text-on-surface-muted hover:text-error-text font-label text-label-md transition-colors duration-state-change">
+          <i data-lucide="log-out" class="w-4 h-4"></i>
+          <span data-design-text-token="label-md">خروج از پنل مدیریت</span>
+        </a>
+      </div>
+    </aside>
+
+    <!-- Main Workspace -->
+    <div class="relative z-10 flex-1 flex flex-col min-w-0">
+      <header class="sticky top-0 z-20 bg-surface/80 backdrop-blur-xl border-b border-outline-variant px-gutter-xl py-gutter-md flex flex-wrap items-center justify-between gap-gutter-md">
+        <div class="flex flex-col">
+          <h1 data-design-text-token="headline-md" class="font-headline text-headline-md text-crisp-white">مدیریت دسترسی‌ها و واگذاری ویرایش</h1>
+          <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-muted">ایجاد حساب ویرایشگر، تعیین صفحات قابل ویرایش و فعال/غیرفعال‌سازی مجوزها</span>
+        </div>
+      </header>
+
+      <main class="flex-1 p-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg max-w-7xl w-full mx-auto items-start">
+        <!-- Create New Editor Account Form (5 cols) -->
+        <section class="lg:col-span-5 rounded-lg bg-surface-container/80 backdrop-blur-md border border-outline-variant p-gutter-xl flex flex-col gap-gutter-md">
+          <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-crisp-white">ایجاد حساب ویرایشگر جدید</h2>
+          <form onsubmit="createEditor(event)" class="flex flex-col gap-gutter-md">
+            <label class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">نام کاربری ویرایشگر</span>
+              <input id="ed-user" type="text" required placeholder="editor.new" class="rounded bg-surface-container-low border border-outline-variant px-gutter-md py-gutter-sm min-h-11 font-body text-body-md text-on-surface">
+            </label>
+            <label class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">رمز عبور اختصاصی</span>
+              <input id="ed-pass" type="password" required placeholder="حداقل ۸ کاراکتر" class="rounded bg-surface-container-low border border-outline-variant px-gutter-md py-gutter-sm min-h-11 font-body text-body-md text-on-surface">
+            </label>
+            <div class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">انتخاب صفحات قابل ویرایش</span>
+              <div class="grid grid-cols-2 gap-gutter-sm">
+                <label class="inline-flex items-center gap-gutter-xs"><input type="checkbox" checked class="rounded bg-surface-container-low border-outline-variant text-primary"><span class="font-label text-label-md">صفحه اصلی</span></label>
+                <label class="inline-flex items-center gap-gutter-xs"><input type="checkbox" checked class="rounded bg-surface-container-low border-outline-variant text-primary"><span class="font-label text-label-md">بنرها و اطلاعیه‌ها</span></label>
+                <label class="inline-flex items-center gap-gutter-xs"><input type="checkbox" class="rounded bg-surface-container-low border-outline-variant text-primary"><span class="font-label text-label-md">سوالات متداول</span></label>
+                <label class="inline-flex items-center gap-gutter-xs"><input type="checkbox" class="rounded bg-surface-container-low border-outline-variant text-primary"><span class="font-label text-label-md">اطلاعات تماس</span></label>
+              </div>
+            </div>
+            <label class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">سطح مجوز</span>
+              <select id="ed-perm" class="rounded bg-surface-container-low border border-outline-variant px-gutter-md py-gutter-sm min-h-11 font-body text-body-md text-on-surface">
+                <option value="مشاهده و ویرایش">مشاهده و ویرایش</option>
+                <option value="فقط مشاهده">فقط مشاهده</option>
+              </select>
+            </label>
+            <button type="submit" class="mt-gutter-xs w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm min-h-11 rounded bg-primary text-on-primary font-label text-label-lg shadow-lg shadow-primary/25 hover:bg-electric-blue/90">
+              <i data-lucide="user-plus" class="w-4 h-4"></i>
+              <span data-design-text-token="label-lg">ایجاد و فعال‌سازی دسترسی</span>
+            </button>
+          </form>
+        </section>
+
+        <!-- Active Editors List & Controls (7 cols) -->
+        <section class="lg:col-span-7 rounded-lg bg-surface-container/80 backdrop-blur-md border border-outline-variant p-gutter-xl flex flex-col gap-gutter-md">
+          <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-crisp-white">ویرایشگران فعال و آخرین فعالیت</h2>
+          <div id="editors-list" class="flex flex-col gap-gutter-md">
+            <article class="rounded-md bg-surface-container-low border border-outline-variant p-gutter-md flex flex-wrap items-center justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-xs">
+                <div class="flex items-center gap-gutter-sm">
+                  <span data-design-text-token="title-md" class="font-title text-title-md text-crisp-white">سارا محمدی (sara.editor)</span>
+                  <span class="status-pill px-gutter-sm py-gutter-xs rounded-full bg-success/20 text-success-text font-label text-label-md">فعال</span>
+                </div>
+                <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-muted">صفحات: صفحه اصلی، بنرها • مجوز: مشاهده و ویرایش • آخرین فعالیت: امروز ۱۴:۲۰</span>
+              </div>
+              <div class="flex items-center gap-gutter-xs">
+                <button type="button" onclick="toggleEditorStatus(this)" class="px-gutter-md py-gutter-xs rounded bg-surface-container border border-outline-variant font-label text-label-md text-warning-text hover:border-warning">غیرفعال‌سازی</button>
+                <button type="button" onclick="revokeEditor(this)" class="px-gutter-md py-gutter-xs rounded bg-error/20 border border-error/40 font-label text-label-md text-error-text">لغو دسترسی</button>
+              </div>
+            </article>
+
+            <article class="rounded-md bg-surface-container-low border border-outline-variant p-gutter-md flex flex-wrap items-center justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-xs">
+                <div class="flex items-center gap-gutter-sm">
+                  <span data-design-text-token="title-md" class="font-title text-title-md text-crisp-white">علی اکبری (ali.faq)</span>
+                  <span class="status-pill px-gutter-sm py-gutter-xs rounded-full bg-success/20 text-success-text font-label text-label-md">فعال</span>
+                </div>
+                <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-muted">صفحات: سوالات متداول، تماس • مجوز: مشاهده و ویرایش • آخرین فعالیت: دیروز ۱۹:۰۵</span>
+              </div>
+              <div class="flex items-center gap-gutter-xs">
+                <button type="button" onclick="toggleEditorStatus(this)" class="px-gutter-md py-gutter-xs rounded bg-surface-container border border-outline-variant font-label text-label-md text-warning-text hover:border-warning">غیرفعال‌سازی</button>
+                <button type="button" onclick="revokeEditor(this)" class="px-gutter-md py-gutter-xs rounded bg-error/20 border border-error/40 font-label text-label-md text-error-text">لغو دسترسی</button>
+              </div>
+            </article>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <script>
+    function toggleEditorStatus(btn) {
+      const card = btn.closest('article');
+      const pill = card.querySelector('.status-pill');
+      if (pill.textContent === 'فعال') {
+        pill.textContent = 'غیرفعال';
+        pill.className = 'status-pill px-gutter-sm py-gutter-xs rounded-full bg-warning/20 text-warning-text font-label text-label-md';
+        btn.textContent = 'فعال‌سازی';
+      } else {
+        pill.textContent = 'فعال';
+        pill.className = 'status-pill px-gutter-sm py-gutter-xs rounded-full bg-success/20 text-success-text font-label text-label-md';
+        btn.textContent = 'غیرفعال‌سازی';
+      }
+    }
+
+    function revokeEditor(btn) {
+      btn.closest('article').remove();
+    }
+
+    function createEditor(e) {
+      e.preventDefault();
+      const u = document.getElementById('ed-user').value;
+      const p = document.getElementById('ed-perm').value;
+      const card = document.createElement('article');
+      card.className = 'rounded-md bg-surface-container-low border border-outline-variant p-gutter-md flex flex-wrap items-center justify-between gap-gutter-md';
+      card.innerHTML = `<div class="flex flex-col gap-gutter-xs">
+        <div class="flex items-center gap-gutter-sm">
+          <span class="font-title text-title-md text-crisp-white">${u}</span>
+          <span class="status-pill px-gutter-sm py-gutter-xs rounded-full bg-success/20 text-success-text font-label text-label-md">فعال</span>
+        </div>
+        <span class="font-label text-label-md text-on-surface-muted">مجوز: ${p} • آخرین فعالیت: همین الان</span>
+      </div>
+      <div class="flex items-center gap-gutter-xs">
+        <button type="button" onclick="toggleEditorStatus(this)" class="px-gutter-md py-gutter-xs rounded bg-surface-container border border-outline-variant font-label text-label-md text-warning-text">غیرفعال‌سازی</button>
+        <button type="button" onclick="revokeEditor(this)" class="px-gutter-md py-gutter-xs rounded bg-error/20 border border-error/40 font-label text-label-md text-error-text">لغو دسترسی</button>
+      </div>`;
+      document.getElementById('editors-list').prepend(card);
+      e.target.reset();
+    }
+  </script>
+
+
+</body></html>

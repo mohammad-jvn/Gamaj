@@ -1,0 +1,397 @@
+<!DOCTYPE html><html lang="fa" dir="rtl"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>داشبورد مدیریت کل — گاماج | گروه آموزشی مشاوره‌ای جوادیان</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="9b6d1b969f84b710===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'electric-blue': '#2563EB',
+        'sky-blue': '#339BFB',
+        'deep-navy': '#172554',
+        'royal-purple': '#620A9A',
+        'midnight-bg': '#080D1A',
+        'crisp-white': '#FFFFFF',
+        'slate-light': '#F1F5F9',
+        'primary': '#2563EB',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#002A78',
+        'on-primary-container': '#DBE1FF',
+        'secondary': '#172554',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#202D5D',
+        'on-secondary-container': '#DCE1FF',
+        'tertiary': '#620A9A',
+        'on-tertiary': '#FFFFFF',
+        'tertiary-container': '#4C007B',
+        'on-tertiary-container': '#F2DAFF',
+        'sky': '#339BFB',
+        'on-sky': '#001C37',
+        'surface': '#080D1A',
+        'on-surface': '#F1F5F9',
+        'surface-container-low': '#0F1526',
+        'on-surface-container-low': '#F1F5F9',
+        'surface-container': '#161B29',
+        'on-surface-container': '#F1F5F9',
+        'surface-container-high': '#1E2538',
+        'on-surface-container-high': '#FFFFFF',
+        'on-surface-muted': '#A6ABBD',
+        'outline': '#424656',
+        'outline-variant': '#2B303E',
+        'success': '#16A34A',
+        'on-success': '#002109',
+        'success-text': '#43C265',
+        'warning': '#F59E0B',
+        'on-warning': '#2A1700',
+        'warning-text': '#FFB95F',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-text': '#FF897D',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        '2xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Vazirmatn"', 'sans-serif'],
+        'headline': ['"Vazirmatn"', 'sans-serif'],
+        'title': ['"Vazirmatn"', 'sans-serif'],
+        'body': ['"Vazirmatn"', 'sans-serif'],
+        'label': ['"Vazirmatn"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '48px', letterSpacing: '0px', fontWeight: '800' }],
+        'display-lg-mobile': ['28px', { lineHeight: '38px', letterSpacing: '0px', fontWeight: '800' }],
+        'headline-lg': ['28px', { lineHeight: '38px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['15px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300..900&amp;display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script>document.addEventListener('DOMContentLoaded', () => lucide.createIcons());</script>
+  <style>[hidden] { display: none !important; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-primary selection:text-on-primary">
+  <div class="relative min-h-screen w-full flex flex-col lg:flex-row">
+    <!-- Executive Gamaj Aurora Background -->
+    <div aria-hidden="true" class="pointer-events-none fixed inset-0 overflow-hidden">
+      <img src="https://lh3.googleusercontent.com/aida/ALJJyrCk8C1qjydN40uc0ErPixOm_zdnsrlur7cdlPielbc-nh6KdRGaz6NuZp-DPVBYXxhV-erbCJJ8yfCmZfbzwEmxzkm16peNdfMS8TMkAUxIQf6SVuYuem-jdAMP1DUdh590hcAIOj4ysGPzeE1zbPIUvniXvNFaqlHhejMPK1BzPfkpEVjmnRxxDPcB1JE09-S9QOabie2eiDYDjq22T52sRO9vxbWNVD-STwYtMJmv3IzHYgoc_4Wa" alt class="w-full h-full object-cover opacity-30" data-stitch-original-src="e35db3d3428fc1e8===../../images/gamaj_dark_bg.jpg">
+      <div class="absolute inset-0 bg-surface/70"></div>
+    </div>
+
+    <!-- Persistent Admin Sidebar -->
+    <aside id="admin-sidebar" class="relative z-20 w-full lg:w-72 shrink-0 bg-surface-container-low/95 backdrop-blur-xl border-b lg:border-b-0 lg:border-l border-outline-variant p-gutter-lg flex flex-col justify-between gap-gutter-lg min-h-fit lg:min-h-screen">
+      <div class="flex flex-col gap-gutter-xl">
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <div class="flex items-center gap-gutter-sm">
+            <div class="w-10 h-10 rounded-md bg-crisp-white p-1 flex items-center justify-center shadow-lg shadow-tertiary/25 shrink-0">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrContXszn7XnVrQ609g0ThM55R0v497pBpSJuD7eTxmgrQfWlp5vtYoemFI52ZHhHj1hbf_ZnKsRxMftw9R6ZamWMXK_AQQ1JIdGCmNAfwUW5wucl3fhvRjObU7IolZG9Y9l6n5vWcpXY_UmuCYdsbuHS7Pfz2bwaIqnMrCY9cEV8ufjIM37AuUsBbAWUb20KlIuf1hjEXGSqrsNrfepzhlaNnv0zCvxavixCGCO1pLrMjmXgFiCqRNI0z5" alt="لوگوی گاماج" class="w-full h-full object-contain" data-stitch-original-src="f5aca0fadf6fedcd===../../uploads/gamaj-graduation-emblem-718395.png">
+            </div>
+            <div class="flex flex-col">
+              <span data-design-text-token="title-md" class="font-title text-title-md text-crisp-white">گاماج — پنل مدیر</span>
+              <span data-design-text-token="label-md" class="font-label text-label-md text-on-tertiary-container">گروه آموزشی مشاوره‌ای جوادیان</span>
+            </div>
+          </div>
+          <button type="button" onclick="toggleMobileNav()" aria-label="باز و بسته کردن منو" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded bg-surface-container border border-outline-variant text-on-surface">
+            <i data-lucide="menu" class="w-5 h-5"></i>
+          </button>
+        </div>
+
+        <nav id="admin-nav" aria-label="منوی پنل مدیریت" class="flex flex-col gap-gutter-xs">
+          <a href="../admin-dashboard/AdminDashboard.html" aria-current="page" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm min-h-11 rounded bg-secondary text-on-secondary border border-primary/40 font-label text-label-lg">
+            <i data-lucide="layout-dashboard" class="w-5 h-5 text-sky"></i>
+            <span data-design-text-token="label-lg">داشبورد مدیریت</span>
+          </a>
+          <a href="../admin-cms/AdminCms.html" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm min-h-11 rounded text-on-surface-muted hover:bg-surface-container hover:text-crisp-white font-label text-label-lg transition-colors duration-state-change">
+            <i data-lucide="file-edit" class="w-5 h-5"></i>
+            <span data-design-text-token="label-lg">مدیریت محتوای سایت</span>
+          </a>
+          <a href="../admin-users/AdminUsers.html" class="nav-super-only flex items-center gap-gutter-sm px-gutter-md py-gutter-sm min-h-11 rounded text-on-surface-muted hover:bg-surface-container hover:text-crisp-white font-label text-label-lg transition-colors duration-state-change">
+            <i data-lucide="users" class="w-5 h-5"></i>
+            <span data-design-text-token="label-lg">مدیریت کاربران و نقش‌ها</span>
+          </a>
+          <a href="../admin-permissions/AdminPermissions.html" class="nav-super-only flex items-center gap-gutter-sm px-gutter-md py-gutter-sm min-h-11 rounded text-on-surface-muted hover:bg-surface-container hover:text-crisp-white font-label text-label-lg transition-colors duration-state-change">
+            <i data-lucide="shield-check" class="w-5 h-5"></i>
+            <span data-design-text-token="label-lg">مدیریت دسترسی‌ها</span>
+          </a>
+          <a href="../admin-audit-log/AdminAuditLog.html" class="nav-super-only flex items-center gap-gutter-sm px-gutter-md py-gutter-sm min-h-11 rounded text-on-surface-muted hover:bg-surface-container hover:text-crisp-white font-label text-label-lg transition-colors duration-state-change">
+            <i data-lucide="history" class="w-5 h-5"></i>
+            <span data-design-text-token="label-lg">تاریخچه تغییرات</span>
+          </a>
+        </nav>
+      </div>
+
+      <!-- Admin Profile & Logout -->
+      <div class="flex flex-col gap-gutter-md pt-gutter-md border-t border-outline-variant">
+        <div class="rounded-lg bg-surface-container/80 border border-outline-variant p-gutter-md flex items-center gap-gutter-sm">
+          <div class="w-10 h-10 rounded-full bg-tertiary-container text-on-tertiary-container flex items-center justify-center font-title text-title-md shrink-0">
+            مک
+          </div>
+          <div class="flex flex-col min-w-0">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg text-crisp-white truncate">مهندس کیانی</span>
+            <span id="sidebar-role-label" data-design-text-token="label-md" class="font-label text-label-md text-sky truncate">Super Admin</span>
+          </div>
+        </div>
+        <a href="../admin-login/AdminLogin.html" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-xs text-on-surface-muted hover:text-error-text font-label text-label-md transition-colors duration-state-change">
+          <i data-lucide="log-out" class="w-4 h-4"></i>
+          <span data-design-text-token="label-md">خروج از پنل مدیریت</span>
+        </a>
+      </div>
+    </aside>
+
+    <!-- Main Workspace -->
+    <div class="relative z-10 flex-1 flex flex-col min-w-0">
+      <!-- Unified Top Header -->
+      <header class="sticky top-0 z-20 bg-surface/80 backdrop-blur-xl border-b border-outline-variant px-gutter-xl py-gutter-md flex flex-wrap items-center justify-between gap-gutter-md">
+        <div class="flex flex-col">
+          <h1 data-design-text-token="headline-md" class="font-headline text-headline-md text-crisp-white">داشبورد مدیریت کل</h1>
+          <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-muted">پایش وضعیت سامانه، تغییرات محتوا و کنترل دسترسی کاربران</span>
+        </div>
+
+        <div class="flex items-center gap-gutter-sm">
+          <!-- Role Preview Switcher (Prototype Demo) -->
+          <select id="role-preview" onchange="switchRolePreview(this.value)" aria-label="پیش‌نمایش نقش مدیریتی" class="rounded bg-surface-container border border-outline-variant px-gutter-md py-gutter-xs min-h-10 font-label text-label-md text-on-surface focus:border-primary focus:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+            <option value="super_admin" selected>نمایش نقش: Super Admin</option>
+            <option value="editor">نمایش نقش: Editor (محدود)</option>
+          </select>
+
+          <a href="../admin-cms/AdminCms.html" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm min-h-10 rounded bg-primary text-on-primary font-label text-label-lg shadow-lg shadow-primary/25 hover:bg-electric-blue/90 transition-colors duration-state-change">
+            <i data-lucide="sparkles" class="w-4 h-4" aria-hidden="true"></i>
+            <span data-design-text-token="label-lg">ویرایش محتوای سایت</span>
+          </a>
+        </div>
+      </header>
+
+      <main class="flex-1 p-gutter-xl flex flex-col gap-gutter-xl max-w-7xl w-full mx-auto">
+        <!-- Editor Mode Banner (hidden in Super Admin) -->
+        <div id="editor-notice" hidden class="rounded-lg bg-warning/10 border border-warning/40 p-gutter-md flex items-center justify-between gap-gutter-md">
+          <div class="flex items-center gap-gutter-sm">
+            <i data-lucide="eye" class="w-5 h-5 text-warning-text shrink-0"></i>
+            <span data-design-text-token="body-md" class="font-body text-body-md text-warning-text">حالت پیش‌نمایش نقش Editor فعال است: دسترسی به اطلاعات خصوصی دانش‌آموزان، مدیریت کاربران و تنظیمات امنیتی مسدود شده است.</span>
+          </div>
+        </div>
+
+        <!-- 5 Key Admin Metric Cards -->
+        <section aria-label="آمار کلی سامانه" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-gutter-md items-stretch">
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full rounded-lg bg-surface-container/80 backdrop-blur-md border border-outline-variant p-gutter-lg flex flex-col justify-between gap-gutter-md">
+            <header class="flex items-center justify-between gap-gutter-sm">
+              <h2 data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface-muted">کل کاربران</h2>
+              <div class="w-9 h-9 rounded-md bg-primary-container/70 text-on-primary-container flex items-center justify-center shrink-0">
+                <i data-lucide="users" class="w-4 h-4"></i>
+              </div>
+            </header>
+            <div class="flex flex-col gap-gutter-xs">
+              <p data-design-text-token="headline-lg" class="font-headline text-headline-lg text-crisp-white tabular-nums">۶ کاربر</p>
+              <span data-design-text-token="label-md" class="font-label text-label-md text-sky">آماده توسعه به +۱۰۰</span>
+            </div>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full rounded-lg bg-surface-container/80 backdrop-blur-md border border-outline-variant p-gutter-lg flex flex-col justify-between gap-gutter-md">
+            <header class="flex items-center justify-between gap-gutter-sm">
+              <h2 data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface-muted">دانش‌آموزان</h2>
+              <div class="w-9 h-9 rounded-md bg-secondary-container text-on-secondary-container flex items-center justify-center shrink-0">
+                <i data-lucide="graduation-cap" class="w-4 h-4"></i>
+              </div>
+            </header>
+            <div class="flex flex-col gap-gutter-xs">
+              <p data-design-text-token="headline-lg" class="font-headline text-headline-lg text-crisp-white tabular-nums">۲ نفر</p>
+              <span data-design-text-token="label-md" class="font-label text-label-md text-success-text">فعال در هفته جاری</span>
+            </div>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full rounded-lg bg-surface-container/80 backdrop-blur-md border border-outline-variant p-gutter-lg flex flex-col justify-between gap-gutter-md">
+            <header class="flex items-center justify-between gap-gutter-sm">
+              <h2 data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface-muted">مشاوران</h2>
+              <div class="w-9 h-9 rounded-md bg-primary-container/70 text-on-primary-container flex items-center justify-center shrink-0">
+                <i data-lucide="user-check" class="w-4 h-4"></i>
+              </div>
+            </header>
+            <div class="flex flex-col gap-gutter-xs">
+              <p data-design-text-token="headline-lg" class="font-headline text-headline-lg text-crisp-white tabular-nums">۱ نفر</p>
+              <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-muted">دکتر مهران کاظمی</span>
+            </div>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full rounded-lg bg-surface-container/80 backdrop-blur-md border border-outline-variant p-gutter-lg flex flex-col justify-between gap-gutter-md">
+            <header class="flex items-center justify-between gap-gutter-sm">
+              <h2 data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface-muted">مدیران و ویرایشگران</h2>
+              <div class="w-9 h-9 rounded-md bg-tertiary-container text-on-tertiary-container flex items-center justify-center shrink-0">
+                <i data-lucide="shield" class="w-4 h-4"></i>
+              </div>
+            </header>
+            <div class="flex flex-col gap-gutter-xs">
+              <p data-design-text-token="headline-lg" class="font-headline text-headline-lg text-crisp-white tabular-nums">۳ نفر</p>
+              <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-muted">۱ مدیر کل • ۲ ویرایشگر</span>
+            </div>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full rounded-lg bg-surface-container/80 backdrop-blur-md border border-outline-variant p-gutter-lg flex flex-col justify-between gap-gutter-md">
+            <header class="flex items-center justify-between gap-gutter-sm">
+              <h2 data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface-muted">وضعیت سامانه</h2>
+              <div class="w-9 h-9 rounded-md bg-success/20 text-success-text flex items-center justify-center shrink-0">
+                <i data-lucide="activity" class="w-4 h-4"></i>
+              </div>
+            </header>
+            <div class="flex flex-col gap-gutter-xs">
+              <p data-design-text-token="headline-lg" class="font-headline text-headline-lg text-success-text">فعال</p>
+              <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-muted tabular-nums">پایداری ۹۹.۹٪ • آماده Firebase</span>
+            </div>
+          </article>
+        </section>
+
+        <!-- Recent Site Changes + Recent User Activities -->
+        <section class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-stretch">
+          <!-- Recent Site Changes -->
+          <article class="lg:col-span-6 h-full rounded-lg bg-surface-container/80 backdrop-blur-md border border-outline-variant p-gutter-lg flex flex-col justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-md">
+              <header class="flex items-center justify-between gap-gutter-sm">
+                <div class="flex items-center gap-gutter-sm">
+                  <i data-lucide="layers" class="w-5 h-5 text-sky"></i>
+                  <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-crisp-white">آخرین تغییرات سایت</h2>
+                </div>
+                <a href="../admin-audit-log/AdminAuditLog.html" class="text-sky hover:text-crisp-white font-label text-label-md">مشاهده همه</a>
+              </header>
+
+              <div class="flex flex-col gap-gutter-sm">
+                <div class="rounded-md bg-surface-container-low border border-outline-variant p-gutter-md flex items-center justify-between gap-gutter-sm">
+                  <div class="flex flex-col gap-gutter-xs">
+                    <span data-design-text-token="title-md" class="font-title text-title-md text-crisp-white">بروزرسانی بنر صفحه اصلی و شعار مجموعه</span>
+                    <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-muted">توسط سارا محمدی (Editor) • امروز ۱۴:۲۰</span>
+                  </div>
+                  <span class="shrink-0 px-gutter-sm py-gutter-xs rounded-full bg-success/20 text-success-text font-label text-label-md">منتشرشده</span>
+                </div>
+
+                <div class="rounded-md bg-surface-container-low border border-outline-variant p-gutter-md flex items-center justify-between gap-gutter-sm">
+                  <div class="flex flex-col gap-gutter-xs">
+                    <span data-design-text-token="title-md" class="font-title text-title-md text-crisp-white">افزودن ۲ سوال متداول جدید درباره آزمون‌ها</span>
+                    <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-muted">توسط علی اکبری (Editor) • دیروز ۱۹:۰۵</span>
+                  </div>
+                  <span class="shrink-0 px-gutter-sm py-gutter-xs rounded-full bg-success/20 text-success-text font-label text-label-md">منتشرشده</span>
+                </div>
+
+                <div class="rounded-md bg-surface-container-low border border-outline-variant p-gutter-md flex items-center justify-between gap-gutter-sm">
+                  <div class="flex flex-col gap-gutter-xs">
+                    <span data-design-text-token="title-md" class="font-title text-title-md text-crisp-white">تغییر متن اطلاعیه عمومی هفته چهارم آذر</span>
+                    <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-muted">توسط مهندس کیانی (Super Admin) • ۲۲ آذر</span>
+                  </div>
+                  <span class="shrink-0 px-gutter-sm py-gutter-xs rounded-full bg-warning/20 text-warning-text font-label text-label-md">پیش‌نویس</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Recent User Activities -->
+          <article id="user-activity-card" class="lg:col-span-6 h-full rounded-lg bg-surface-container/80 backdrop-blur-md border border-outline-variant p-gutter-lg flex flex-col justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-md">
+              <header class="flex items-center justify-between gap-gutter-sm">
+                <div class="flex items-center gap-gutter-sm">
+                  <i data-lucide="activity" class="w-5 h-5 text-on-tertiary-container"></i>
+                  <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-crisp-white">آخرین فعالیت کاربران</h2>
+                </div>
+                <a href="../admin-users/AdminUsers.html" class="text-sky hover:text-crisp-white font-label text-label-md">مدیریت کاربران</a>
+              </header>
+
+              <div class="flex flex-col gap-gutter-sm">
+                <div class="rounded-md bg-surface-container-low border border-outline-variant p-gutter-md flex items-center justify-between gap-gutter-sm">
+                  <div class="flex flex-col gap-gutter-xs">
+                    <span data-design-text-token="title-md" class="font-title text-title-md text-crisp-white">امیرحسین رضایی — ثبت گزارش روزانه (فیزیک)</span>
+                    <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-muted">نقش: Student • ۳۵ دقیقه پیش</span>
+                  </div>
+                  <span class="shrink-0 px-gutter-sm py-gutter-xs rounded-full bg-primary-container text-on-primary-container font-label text-label-md">Student</span>
+                </div>
+
+                <div class="rounded-md bg-surface-container-low border border-outline-variant p-gutter-md flex items-center justify-between gap-gutter-sm">
+                  <div class="flex flex-col gap-gutter-xs">
+                    <span data-design-text-token="title-md" class="font-title text-title-md text-crisp-white">دکتر مهران کاظمی — انتشار برنامه هفتگی جدید</span>
+                    <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-muted">نقش: Counselor • ۲ ساعت پیش</span>
+                  </div>
+                  <span class="shrink-0 px-gutter-sm py-gutter-xs rounded-full bg-secondary-container text-on-secondary-container font-label text-label-md">Counselor</span>
+                </div>
+
+                <div class="rounded-md bg-surface-container-low border border-outline-variant p-gutter-md flex items-center justify-between gap-gutter-sm">
+                  <div class="flex flex-col gap-gutter-xs">
+                    <span data-design-text-token="title-md" class="font-title text-title-md text-crisp-white">سارا محمدی — ویرایش صفحه سوالات متداول</span>
+                    <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-muted">نقش: Editor • ۴ ساعت پیش</span>
+                  </div>
+                  <span class="shrink-0 px-gutter-sm py-gutter-xs rounded-full bg-tertiary-container text-on-tertiary-container font-label text-label-md">Editor</span>
+                </div>
+              </div>
+            </div>
+          </article>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <script>
+    function toggleMobileNav() {
+      const nav = document.getElementById('admin-nav');
+      nav.classList.toggle('hidden');
+    }
+
+    function switchRolePreview(role) {
+      const superItems = document.querySelectorAll('.nav-super-only');
+      const notice = document.getElementById('editor-notice');
+      const activityCard = document.getElementById('user-activity-card');
+      const roleLabel = document.getElementById('sidebar-role-label');
+
+      if (role === 'editor') {
+        superItems.forEach(el => el.setAttribute('hidden', ''));
+        notice.removeAttribute('hidden');
+        activityCard.setAttribute('hidden', '');
+        roleLabel.textContent = 'Editor (دسترسی محدود)';
+      } else {
+        superItems.forEach(el => el.removeAttribute('hidden'));
+        notice.setAttribute('hidden', '');
+        activityCard.removeAttribute('hidden');
+        roleLabel.textContent = 'Super Admin';
+      }
+    }
+  </script>
+
+
+</body></html>

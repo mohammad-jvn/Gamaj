@@ -1,0 +1,368 @@
+<!DOCTYPE html><html lang="fa" dir="rtl"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>مدیریت محتوای سایت (CMS) — گاماج | گروه آموزشی مشاوره‌ای جوادیان</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="9b6d1b969f84b710===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'electric-blue': '#2563EB',
+        'sky-blue': '#339BFB',
+        'deep-navy': '#172554',
+        'royal-purple': '#620A9A',
+        'midnight-bg': '#080D1A',
+        'crisp-white': '#FFFFFF',
+        'slate-light': '#F1F5F9',
+        'primary': '#2563EB',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#002A78',
+        'on-primary-container': '#DBE1FF',
+        'secondary': '#172554',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#202D5D',
+        'on-secondary-container': '#DCE1FF',
+        'tertiary': '#620A9A',
+        'on-tertiary': '#FFFFFF',
+        'tertiary-container': '#4C007B',
+        'on-tertiary-container': '#F2DAFF',
+        'sky': '#339BFB',
+        'on-sky': '#001C37',
+        'surface': '#080D1A',
+        'on-surface': '#F1F5F9',
+        'surface-container-low': '#0F1526',
+        'on-surface-container-low': '#F1F5F9',
+        'surface-container': '#161B29',
+        'on-surface-container': '#F1F5F9',
+        'surface-container-high': '#1E2538',
+        'on-surface-container-high': '#FFFFFF',
+        'on-surface-muted': '#A6ABBD',
+        'outline': '#424656',
+        'outline-variant': '#2B303E',
+        'success': '#16A34A',
+        'on-success': '#002109',
+        'success-text': '#43C265',
+        'warning': '#F59E0B',
+        'on-warning': '#2A1700',
+        'warning-text': '#FFB95F',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-text': '#FF897D',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        '2xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Vazirmatn"', 'sans-serif'],
+        'headline': ['"Vazirmatn"', 'sans-serif'],
+        'title': ['"Vazirmatn"', 'sans-serif'],
+        'body': ['"Vazirmatn"', 'sans-serif'],
+        'label': ['"Vazirmatn"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '48px', letterSpacing: '0px', fontWeight: '800' }],
+        'display-lg-mobile': ['28px', { lineHeight: '38px', letterSpacing: '0px', fontWeight: '800' }],
+        'headline-lg': ['28px', { lineHeight: '38px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['15px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300..900&amp;display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script>document.addEventListener('DOMContentLoaded', () => lucide.createIcons());</script>
+  <style>[hidden] { display: none !important; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-primary selection:text-on-primary">
+  <div class="relative min-h-screen w-full flex flex-col lg:flex-row">
+    <div aria-hidden="true" class="pointer-events-none fixed inset-0 overflow-hidden">
+      <img src="https://lh3.googleusercontent.com/aida/ALJJyrCk8C1qjydN40uc0ErPixOm_zdnsrlur7cdlPielbc-nh6KdRGaz6NuZp-DPVBYXxhV-erbCJJ8yfCmZfbzwEmxzkm16peNdfMS8TMkAUxIQf6SVuYuem-jdAMP1DUdh590hcAIOj4ysGPzeE1zbPIUvniXvNFaqlHhejMPK1BzPfkpEVjmnRxxDPcB1JE09-S9QOabie2eiDYDjq22T52sRO9vxbWNVD-STwYtMJmv3IzHYgoc_4Wa" alt class="w-full h-full object-cover opacity-30" data-stitch-original-src="e35db3d3428fc1e8===../../images/gamaj_dark_bg.jpg">
+      <div class="absolute inset-0 bg-surface/70"></div>
+    </div>
+
+    <!-- Persistent Admin Sidebar (Shell Parity) -->
+    <aside class="relative z-20 w-full lg:w-72 shrink-0 bg-surface-container-low border-b lg:border-b-0 lg:border-l border-outline-variant p-gutter-lg flex flex-col justify-between gap-gutter-lg min-h-fit lg:min-h-screen">
+      <div class="flex flex-col gap-gutter-xl">
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <div class="flex items-center gap-gutter-sm">
+            <div class="w-10 h-10 rounded-md bg-crisp-white p-1 flex items-center justify-center shadow-lg shadow-tertiary/25 shrink-0">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrContXszn7XnVrQ609g0ThM55R0v497pBpSJuD7eTxmgrQfWlp5vtYoemFI52ZHhHj1hbf_ZnKsRxMftw9R6ZamWMXK_AQQ1JIdGCmNAfwUW5wucl3fhvRjObU7IolZG9Y9l6n5vWcpXY_UmuCYdsbuHS7Pfz2bwaIqnMrCY9cEV8ufjIM37AuUsBbAWUb20KlIuf1hjEXGSqrsNrfepzhlaNnv0zCvxavixCGCO1pLrMjmXgFiCqRNI0z5" alt="لوگوی گاماج" class="w-full h-full object-contain" data-stitch-original-src="f5aca0fadf6fedcd===../../uploads/gamaj-graduation-emblem-718395.png">
+            </div>
+            <div class="flex flex-col">
+              <span data-design-text-token="title-md" class="font-title text-title-md text-crisp-white">گاماج — پنل مدیر</span>
+              <span data-design-text-token="label-md" class="font-label text-label-md text-on-tertiary-container">گروه آموزشی مشاوره‌ای جوادیان</span>
+            </div>
+          </div>
+        </div>
+
+        <nav aria-label="منوی پنل مدیریت" class="flex flex-col gap-gutter-xs">
+          <a href="../admin-dashboard/AdminDashboard.html" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm min-h-11 rounded text-on-surface-muted hover:bg-surface-container hover:text-crisp-white font-label text-label-lg transition-colors duration-state-change">
+            <i data-lucide="layout-dashboard" class="w-5 h-5"></i>
+            <span data-design-text-token="label-lg">داشبورد مدیریت</span>
+          </a>
+          <a href="../admin-cms/AdminCms.html" aria-current="page" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm min-h-11 rounded bg-secondary text-on-secondary border border-primary/40 font-label text-label-lg">
+            <i data-lucide="file-edit" class="w-5 h-5 text-sky"></i>
+            <span data-design-text-token="label-lg">مدیریت محتوای سایت</span>
+          </a>
+          <a href="../admin-users/AdminUsers.html" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm min-h-11 rounded text-on-surface-muted hover:bg-surface-container hover:text-crisp-white font-label text-label-lg transition-colors duration-state-change">
+            <i data-lucide="users" class="w-5 h-5"></i>
+            <span data-design-text-token="label-lg">مدیریت کاربران و نقش‌ها</span>
+          </a>
+          <a href="../admin-permissions/AdminPermissions.html" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm min-h-11 rounded text-on-surface-muted hover:bg-surface-container hover:text-crisp-white font-label text-label-lg transition-colors duration-state-change">
+            <i data-lucide="shield-check" class="w-5 h-5"></i>
+            <span data-design-text-token="label-lg">مدیریت دسترسی‌ها</span>
+          </a>
+          <a href="../admin-audit-log/AdminAuditLog.html" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm min-h-11 rounded text-on-surface-muted hover:bg-surface-container hover:text-crisp-white font-label text-label-lg transition-colors duration-state-change">
+            <i data-lucide="history" class="w-5 h-5"></i>
+            <span data-design-text-token="label-lg">تاریخچه تغییرات</span>
+          </a>
+        </nav>
+      </div>
+
+      <div class="flex flex-col gap-gutter-md pt-gutter-md border-t border-outline-variant">
+        <div class="rounded-lg bg-surface-container/80 border border-outline-variant p-gutter-md flex items-center gap-gutter-sm">
+          <div class="w-10 h-10 rounded-full bg-tertiary-container text-on-tertiary-container flex items-center justify-center font-title text-title-md shrink-0">
+            مک
+          </div>
+          <div class="flex flex-col min-w-0">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg text-crisp-white truncate">مهندس کیانی</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md text-sky truncate">Super Admin</span>
+          </div>
+        </div>
+        <a href="../admin-login/AdminLogin.html" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-xs text-on-surface-muted hover:text-error-text font-label text-label-md transition-colors duration-state-change">
+          <i data-lucide="log-out" class="w-4 h-4"></i>
+          <span data-design-text-token="label-md">خروج از پنل مدیریت</span>
+        </a>
+      </div>
+    </aside>
+
+    <!-- Main Workspace -->
+    <div class="relative z-10 flex-1 flex flex-col min-w-0">
+      <header class="sticky top-0 z-20 bg-surface/80 backdrop-blur-xl border-b border-outline-variant px-gutter-xl py-gutter-md flex flex-wrap items-center justify-between gap-gutter-md">
+        <div class="flex flex-col">
+          <h1 data-design-text-token="headline-md" class="font-headline text-headline-md text-crisp-white">مدیریت محتوای سایت (CMS)</h1>
+          <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-muted">ویرایش بصری بدون نیاز به کدنویسی همراه با پیش‌نمایش زنده</span>
+        </div>
+
+        <div class="flex items-center gap-gutter-sm">
+          <button type="button" onclick="openPreview()" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-gutter-sm min-h-10 rounded bg-secondary text-on-secondary border border-outline-variant hover:bg-secondary-container font-label text-label-lg transition-colors duration-state-change">
+            <i data-lucide="eye" class="w-4 h-4"></i>
+            <span data-design-text-token="label-lg">پیش‌نمایش تغییرات</span>
+          </button>
+
+          <button type="button" onclick="publishCms()" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm min-h-10 rounded bg-primary text-on-primary font-label text-label-lg shadow-lg shadow-primary/25 hover:bg-electric-blue/90 transition-colors duration-state-change">
+            <i data-lucide="check-circle" class="w-4 h-4"></i>
+            <span data-design-text-token="label-lg">انتشار تغییرات</span>
+          </button>
+        </div>
+      </header>
+
+      <main class="flex-1 p-gutter-xl flex flex-col gap-gutter-lg max-w-6xl w-full mx-auto">
+        <div id="cms-toast" hidden class="rounded-lg bg-success/20 border border-success/40 p-gutter-md flex items-center justify-between gap-gutter-sm">
+          <span data-design-text-token="label-lg" class="font-label text-label-lg text-success-text">تغییرات با موفقیت در نسخه پیش‌نمایش و تاریخچه تغییرات ثبت شد.</span>
+        </div>
+
+        <!-- CMS Section Tabs -->
+        <div class="flex flex-wrap items-center gap-gutter-xs" role="tablist">
+          <button type="button" onclick="switchCmsTab(&#39;brand&#39;, this)" class="cms-tab px-gutter-md py-gutter-sm rounded bg-primary text-on-primary font-label text-label-md">نام، لوگو و صفحه اصلی</button>
+          <button type="button" onclick="switchCmsTab(&#39;banners&#39;, this)" class="cms-tab px-gutter-md py-gutter-sm rounded bg-surface-container text-on-surface-muted border border-outline-variant hover:text-crisp-white font-label text-label-md">بنرها و اطلاعیه‌ها</button>
+          <button type="button" onclick="switchCmsTab(&#39;faq&#39;, this)" class="cms-tab px-gutter-md py-gutter-sm rounded bg-surface-container text-on-surface-muted border border-outline-variant hover:text-crisp-white font-label text-label-md">سوالات متداول و تماس</button>
+          <button type="button" onclick="switchCmsTab(&#39;theme&#39;, this)" class="cms-tab px-gutter-md py-gutter-sm rounded bg-surface-container text-on-surface-muted border border-outline-variant hover:text-crisp-white font-label text-label-md">رنگ‌بندی، فوتر و منوها</button>
+        </div>
+
+        <!-- Tab 1: Brand & Homepage -->
+        <section id="tab-brand" class="cms-panel rounded-lg bg-surface-container/80 backdrop-blur-md border border-outline-variant p-gutter-xl flex flex-col gap-gutter-lg">
+          <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-crisp-white">هویت برند و متن‌های صفحه اصلی</h2>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md">
+            <label class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">نام مجموعه یا برند</span>
+              <input id="cms-brand-name" type="text" value="مسیر کنکور" class="w-full rounded bg-surface-container-low border border-outline-variant px-gutter-md py-gutter-sm min-h-11 font-body text-body-md text-on-surface focus:border-primary focus:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+            </label>
+            <label class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">تیتر اصلی معرفی سامانه</span>
+              <input id="cms-hero-title" type="text" value="مدیریت هوشمند مطالعه و تحلیل عملکرد کنکور" class="w-full rounded bg-surface-container-low border border-outline-variant px-gutter-md py-gutter-sm min-h-11 font-body text-body-md text-on-surface focus:border-primary focus:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+            </label>
+          </div>
+          <label class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">متن معرفی سامانه در صفحه اصلی</span>
+            <textarea id="cms-hero-desc" rows="3" class="w-full rounded bg-surface-container-low border border-outline-variant p-gutter-md font-body text-body-md text-on-surface focus:border-primary focus:outline-none focus-visible:ring-2 focus-visible:ring-primary">محیط یکپارچه برای تنظیم برنامه هفتگی دقیق توسط مشاور تحصیلی، ثبت گزارش مطالعه روزانه و پایش مستمر پیشرفت تست‌زنی دانش‌آموزان.</textarea>
+          </label>
+          <div class="rounded-md bg-surface-container-low border border-dashed border-outline-variant p-gutter-md flex items-center justify-between gap-gutter-md">
+            <div class="flex items-center gap-gutter-sm">
+              <div class="w-10 h-10 rounded bg-primary flex items-center justify-center text-on-primary">
+                <i data-lucide="image" class="w-5 h-5"></i>
+              </div>
+              <div class="flex flex-col">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg text-crisp-white">لوگوی اصلی مجموعه</span>
+                <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-muted">فرمت SVG یا PNG شفاف</span>
+              </div>
+            </div>
+            <label class="cursor-pointer px-gutter-md py-gutter-xs rounded bg-surface-container border border-outline-variant font-label text-label-md text-on-surface hover:border-primary">
+              تغییر لوگو
+              <input type="file" class="sr-only">
+            </label>
+          </div>
+        </section>
+
+        <!-- Tab 2: Banners & Announcements -->
+        <section id="tab-banners" hidden class="cms-panel rounded-lg bg-surface-container/80 backdrop-blur-md border border-outline-variant p-gutter-xl flex flex-col gap-gutter-lg">
+          <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-crisp-white">مدیریت بنرها و اطلاعیه‌های عمومی</h2>
+          <label class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">متن اطلاعیه عمومی بالای داشبورد</span>
+            <input id="cms-announcement" type="text" value="ثبت کارنامه آزمون جامع جمعه تا ساعت ۲۲:۰۰ فعال است." class="w-full rounded bg-surface-container-low border border-outline-variant px-gutter-md py-gutter-sm min-h-11 font-body text-body-md text-on-surface focus:border-primary focus:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+          </label>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md">
+            <div class="rounded-md bg-surface-container-low border border-outline-variant p-gutter-md flex flex-col gap-gutter-sm">
+              <span data-design-text-token="title-md" class="font-title text-title-md text-crisp-white">بنر اصلی پنل دانش‌آموز</span>
+              <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-muted">ابعاد پیشنهادی: ۱۲۰۰×۳۰۰ پیکسل</span>
+              <button type="button" class="self-start px-gutter-md py-gutter-xs rounded bg-secondary text-on-secondary font-label text-label-md">آپلود تصویر بنر جدید</button>
+            </div>
+            <div class="rounded-md bg-surface-container-low border border-outline-variant p-gutter-md flex flex-col gap-gutter-sm">
+              <span data-design-text-token="title-md" class="font-title text-title-md text-crisp-white">وضعیت نمایش اطلاعیه</span>
+              <label class="inline-flex items-center gap-gutter-sm cursor-pointer">
+                <input type="checkbox" checked class="rounded bg-surface-container border-outline-variant text-primary focus:ring-primary">
+                <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface">نمایش برای دانش‌آموزان و مشاوران</span>
+              </label>
+            </div>
+          </div>
+        </section>
+
+        <!-- Tab 3: FAQ & Contact -->
+        <section id="tab-faq" hidden class="cms-panel rounded-lg bg-surface-container/80 backdrop-blur-md border border-outline-variant p-gutter-xl flex flex-col gap-gutter-lg">
+          <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-crisp-white">اطلاعات تماس، شبکه‌های اجتماعی و سوالات متداول</h2>
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-md">
+            <label class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">شماره تماس پشتیبانی</span>
+              <input type="text" value="۰۲۱-۸۸۴۵۱۲۰۰" class="w-full rounded bg-surface-container-low border border-outline-variant px-gutter-md py-gutter-sm min-h-11 font-body text-body-md text-on-surface tabular-nums">
+            </label>
+            <label class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">لینک کانال تلگرام</span>
+              <input type="text" value="https://t.me/masirkonkur" class="w-full rounded bg-surface-container-low border border-outline-variant px-gutter-md py-gutter-sm min-h-11 font-body text-body-md text-on-surface">
+            </label>
+            <label class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">صفحه اینستاگرام</span>
+              <input type="text" value="@masirkonkur.academy" class="w-full rounded bg-surface-container-low border border-outline-variant px-gutter-md py-gutter-sm min-h-11 font-body text-body-md text-on-surface">
+            </label>
+          </div>
+          <div class="rounded-md bg-surface-container-low border border-outline-variant p-gutter-md flex flex-col gap-gutter-sm">
+            <span data-design-text-token="title-md" class="font-title text-title-md text-crisp-white">سوال متداول #۱: نحوه تغییر برنامه هفتگی</span>
+            <input type="text" value="برنامه هفتگی صرفاً توسط مشاور تحصیلی تنظیم و اصلاح می‌شود و دانش‌آموز گزارش عملکرد واقعی خود را ثبت می‌کند." class="w-full rounded bg-surface-container border border-outline-variant px-gutter-md py-gutter-sm min-h-11 font-body text-body-md text-on-surface">
+          </div>
+        </section>
+
+        <!-- Tab 4: Theme, Footer & Menus -->
+        <section id="tab-theme" hidden class="cms-panel rounded-lg bg-surface-container/80 backdrop-blur-md border border-outline-variant p-gutter-xl flex flex-col gap-gutter-lg">
+          <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-crisp-white">تنظیمات ظاهری، فوتر و منوها</h2>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md">
+            <label class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">متن کپی‌رایت فوتر</span>
+              <input id="cms-footer" type="text" value="تمامی حقوق برای آکادمی مشاوره مسیر کنکور محفوظ است — ۱۴۰۵" class="w-full rounded bg-surface-container-low border border-outline-variant px-gutter-md py-gutter-sm min-h-11 font-body text-body-md text-on-surface">
+            </label>
+            <label class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">پالت تاکیدی قابل تغییر</span>
+              <select class="w-full rounded bg-surface-container-low border border-outline-variant px-gutter-md py-gutter-sm min-h-11 font-body text-body-md text-on-surface">
+                <option selected>آبی الکتریکی و بنفش سلطنتی (پیش‌فرض)</option>
+                <option>سرمه‌ای کلاسیک و آبی آسمانی</option>
+              </select>
+            </label>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <!-- Live Preview Modal -->
+  <div id="preview-modal" hidden class="fixed inset-0 z-50 bg-surface/80 backdrop-blur-md flex items-center justify-center p-gutter-lg" role="dialog" aria-modal="true" aria-labelledby="preview-title">
+    <div class="w-full max-w-2xl rounded-lg bg-surface-container border border-outline-variant p-gutter-xl shadow-2xl flex flex-col gap-gutter-lg">
+      <header class="flex items-center justify-between gap-gutter-sm border-b border-outline-variant pb-gutter-md">
+        <h3 id="preview-title" data-design-text-token="title-lg" class="font-title text-title-lg text-crisp-white">پیش‌نمایش زنده تغییرات</h3>
+        <button type="button" onclick="closePreview()" aria-label="بستن پیش‌نمایش" class="w-9 h-9 rounded bg-surface-container-low border border-outline-variant text-on-surface flex items-center justify-center">
+          <i data-lucide="x" class="w-4 h-4"></i>
+        </button>
+      </header>
+      <div class="rounded-lg bg-surface-container-low border border-outline-variant p-gutter-lg flex flex-col gap-gutter-sm">
+        <span id="prev-brand" data-design-text-token="label-md" class="font-label text-label-md text-sky">مسیر کنکور</span>
+        <h4 id="prev-title" data-design-text-token="headline-md" class="font-headline text-headline-md text-crisp-white">مدیریت هوشمند مطالعه و تحلیل عملکرد کنکور</h4>
+        <p id="prev-desc" data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted"></p>
+        <div class="mt-gutter-sm pt-gutter-sm border-t border-outline-variant">
+          <span id="prev-footer" data-design-text-token="label-md" class="font-label text-label-md text-on-surface-muted"></span>
+        </div>
+      </div>
+      <footer class="flex items-center justify-end gap-gutter-sm">
+        <button type="button" onclick="closePreview()" class="px-gutter-lg py-gutter-sm min-h-10 rounded bg-surface-container-low border border-outline-variant font-label text-label-lg text-on-surface">بستن</button>
+        <button type="button" onclick="closePreview(); publishCms();" class="px-gutter-lg py-gutter-sm min-h-10 rounded bg-primary text-on-primary font-label text-label-lg">تایید و انتشار</button>
+      </footer>
+    </div>
+  </div>
+
+  <script>
+    function switchCmsTab(tabId, clickedBtn) {
+      document.querySelectorAll('.cms-tab').forEach(btn => {
+        btn.className = 'cms-tab px-gutter-md py-gutter-sm rounded bg-surface-container text-on-surface-muted border border-outline-variant hover:text-crisp-white font-label text-label-md';
+      });
+      clickedBtn.className = 'cms-tab px-gutter-md py-gutter-sm rounded bg-primary text-on-primary font-label text-label-md';
+      document.querySelectorAll('.cms-panel').forEach(p => p.setAttribute('hidden', ''));
+      document.getElementById('tab-' + tabId).removeAttribute('hidden');
+    }
+
+    function openPreview() {
+      document.getElementById('prev-brand').textContent = document.getElementById('cms-brand-name').value;
+      document.getElementById('prev-title').textContent = document.getElementById('cms-hero-title').value;
+      document.getElementById('prev-desc').textContent = document.getElementById('cms-hero-desc').value;
+      document.getElementById('prev-footer').textContent = document.getElementById('cms-footer').value;
+      document.getElementById('preview-modal').removeAttribute('hidden');
+    }
+
+    function closePreview() {
+      document.getElementById('preview-modal').setAttribute('hidden', '');
+    }
+
+    function publishCms() {
+      document.getElementById('cms-toast').removeAttribute('hidden');
+    }
+  </script>
+
+
+</body></html>

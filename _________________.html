@@ -1,0 +1,489 @@
+<!DOCTYPE html><html lang="fa" dir="rtl"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>داشبورد دانش‌آموز — گاماج | گروه آموزشی مشاوره‌ای جوادیان</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="9b6d1b969f84b710===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'electric-blue': '#2563EB',
+        'sky-blue': '#339BFB',
+        'deep-navy': '#172554',
+        'royal-purple': '#620A9A',
+        'midnight-bg': '#080D1A',
+        'crisp-white': '#FFFFFF',
+        'slate-light': '#F1F5F9',
+        'primary': '#2563EB',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#002A78',
+        'on-primary-container': '#DBE1FF',
+        'secondary': '#172554',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#202D5D',
+        'on-secondary-container': '#DCE1FF',
+        'tertiary': '#620A9A',
+        'on-tertiary': '#FFFFFF',
+        'tertiary-container': '#4C007B',
+        'on-tertiary-container': '#F2DAFF',
+        'sky': '#339BFB',
+        'on-sky': '#001C37',
+        'surface': '#080D1A',
+        'on-surface': '#F1F5F9',
+        'surface-container-low': '#0F1526',
+        'on-surface-container-low': '#F1F5F9',
+        'surface-container': '#161B29',
+        'on-surface-container': '#F1F5F9',
+        'surface-container-high': '#1E2538',
+        'on-surface-container-high': '#FFFFFF',
+        'on-surface-muted': '#A6ABBD',
+        'outline': '#424656',
+        'outline-variant': '#2B303E',
+        'success': '#16A34A',
+        'on-success': '#002109',
+        'success-text': '#43C265',
+        'warning': '#F59E0B',
+        'on-warning': '#2A1700',
+        'warning-text': '#FFB95F',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-text': '#FF897D',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        '2xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Vazirmatn"', 'sans-serif'],
+        'headline': ['"Vazirmatn"', 'sans-serif'],
+        'title': ['"Vazirmatn"', 'sans-serif'],
+        'body': ['"Vazirmatn"', 'sans-serif'],
+        'label': ['"Vazirmatn"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '48px', letterSpacing: '0px', fontWeight: '800' }],
+        'display-lg-mobile': ['28px', { lineHeight: '38px', letterSpacing: '0px', fontWeight: '800' }],
+        'headline-lg': ['28px', { lineHeight: '38px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['15px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300..900&amp;display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script>document.addEventListener('DOMContentLoaded', () => lucide.createIcons());</script>
+  <style>[hidden] { display: none !important; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-primary selection:text-on-primary">
+  <div class="relative min-h-screen w-full flex flex-col lg:flex-row">
+    <!-- Subtle Gamaj Aurora Ambient Background -->
+    <div aria-hidden="true" class="pointer-events-none fixed inset-0 overflow-hidden">
+      <img src="https://lh3.googleusercontent.com/aida/ALJJyrCk8C1qjydN40uc0ErPixOm_zdnsrlur7cdlPielbc-nh6KdRGaz6NuZp-DPVBYXxhV-erbCJJ8yfCmZfbzwEmxzkm16peNdfMS8TMkAUxIQf6SVuYuem-jdAMP1DUdh590hcAIOj4ysGPzeE1zbPIUvniXvNFaqlHhejMPK1BzPfkpEVjmnRxxDPcB1JE09-S9QOabie2eiDYDjq22T52sRO9vxbWNVD-STwYtMJmv3IzHYgoc_4Wa" alt class="w-full h-full object-cover opacity-30" data-stitch-original-src="e35db3d3428fc1e8===../../images/gamaj_dark_bg.jpg">
+      <div class="absolute inset-0 bg-surface/70"></div>
+    </div>
+
+    <!-- Persistent RTL Sidebar -->
+    <aside class="relative z-10 w-full lg:w-72 shrink-0 bg-surface-container-low/90 backdrop-blur-xl border-b lg:border-b-0 lg:border-l border-outline-variant p-gutter-lg flex flex-col justify-between gap-gutter-lg min-h-fit lg:min-h-screen">
+      <div class="flex flex-col gap-gutter-xl">
+        <!-- Brand Mark -->
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <div class="flex items-center gap-gutter-sm">
+            <div class="w-10 h-10 rounded-md bg-crisp-white p-1 flex items-center justify-center shadow-lg shadow-primary/30 shrink-0">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrContXszn7XnVrQ609g0ThM55R0v497pBpSJuD7eTxmgrQfWlp5vtYoemFI52ZHhHj1hbf_ZnKsRxMftw9R6ZamWMXK_AQQ1JIdGCmNAfwUW5wucl3fhvRjObU7IolZG9Y9l6n5vWcpXY_UmuCYdsbuHS7Pfz2bwaIqnMrCY9cEV8ufjIM37AuUsBbAWUb20KlIuf1hjEXGSqrsNrfepzhlaNnv0zCvxavixCGCO1pLrMjmXgFiCqRNI0z5" alt="لوگوی گاماج" class="w-full h-full object-contain" data-stitch-original-src="f5aca0fadf6fedcd===../../uploads/gamaj-graduation-emblem-718395.png">
+            </div>
+            <div class="flex flex-col">
+              <span data-design-text-token="title-md" class="font-title text-title-md text-crisp-white">گاماج</span>
+              <span data-design-text-token="label-md" class="font-label text-label-md text-sky">گروه آموزشی مشاوره‌ای جوادیان</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Primary Navigation -->
+        <nav aria-label="منوی اصلی دانش‌آموز" class="flex flex-col gap-gutter-xs">
+          <a href="../student-dashboard/StudentDashboard.html" aria-current="page" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm min-h-[44px] rounded bg-secondary text-on-secondary border border-primary/40 font-label text-label-lg">
+            <i data-lucide="layout-dashboard" class="w-5 h-5 text-sky"></i>
+            <span data-design-text-token="label-lg">داشبورد</span>
+          </a>
+          <a href="../weekly-schedule/WeeklySchedule.html" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm min-h-[44px] rounded text-on-surface-muted hover:bg-surface-container hover:text-crisp-white font-label text-label-lg transition-colors duration-state-change">
+            <i data-lucide="calendar-days" class="w-5 h-5"></i>
+            <span data-design-text-token="label-lg">برنامه هفتگی</span>
+          </a>
+          <a href="../daily-report/DailyReport.html" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm min-h-[44px] rounded text-on-surface-muted hover:bg-surface-container hover:text-crisp-white font-label text-label-lg transition-colors duration-state-change">
+            <i data-lucide="clipboard-check" class="w-5 h-5"></i>
+            <span data-design-text-token="label-lg">ثبت گزارش روزانه</span>
+          </a>
+        </nav>
+      </div>
+
+      <!-- Student Profile & Counselor Info -->
+      <div class="flex flex-col gap-gutter-md pt-gutter-md border-t border-outline-variant">
+        <div class="rounded-lg bg-surface-container/80 border border-outline-variant p-gutter-md flex items-center gap-gutter-sm">
+          <div class="w-10 h-10 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center font-title text-title-md shrink-0">
+            ار
+          </div>
+          <div class="flex flex-col min-w-0">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg text-crisp-white truncate">امیرحسین رضایی</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-muted truncate">دوازدهم تجربی • مشاور: دکتر کاظمی</span>
+          </div>
+        </div>
+        <a href="../login/Login.html" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-xs text-on-surface-muted hover:text-error-text font-label text-label-md transition-colors duration-state-change">
+          <i data-lucide="log-out" class="w-4 h-4"></i>
+          <span data-design-text-token="label-md">خروج از حساب</span>
+        </a>
+      </div>
+    </aside>
+
+    <!-- Main Workspace -->
+    <div class="relative z-10 flex-1 flex flex-col min-w-0">
+      <!-- Unified Top Header -->
+      <header class="sticky top-0 z-20 bg-surface/80 backdrop-blur-xl border-b border-outline-variant px-gutter-xl py-gutter-md flex flex-wrap items-center justify-between gap-gutter-md">
+        <div class="flex flex-col">
+          <h1 data-design-text-token="headline-md" class="font-headline text-headline-md text-crisp-white">داشبورد مطالعه</h1>
+          <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-muted">سه‌شنبه ۲۴ آذر ۱۴۰۵ • هفته چهارم پاییز</span>
+        </div>
+
+        <div class="flex items-center gap-gutter-sm">
+          <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="اعلان‌ها" class="relative inline-flex items-center justify-center w-10 h-10 rounded bg-surface-container text-on-surface border border-outline-variant hover:bg-surface-container-high transition-colors duration-state-change">
+            <i data-lucide="bell" class="w-5 h-5"></i>
+            <span data-component-id="badge-dot" data-component-type="badge" data-component-variant="dot" class="absolute top-2 left-2 w-2 h-2 rounded-full bg-sky"></span>
+          </button>
+
+          <a href="../daily-report/DailyReport.html" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm min-h-10 rounded bg-primary text-on-primary font-label text-label-lg shadow-lg shadow-primary/25 hover:bg-electric-blue/90 transition-colors duration-state-change">
+            <i data-lucide="plus-circle" class="w-4 h-4" aria-hidden="true"></i>
+            <span data-design-text-token="label-lg">ثبت گزارش روزانه</span>
+          </a>
+        </div>
+      </header>
+
+      <!-- Dashboard Content -->
+      <main class="flex-1 p-gutter-xl flex flex-col gap-gutter-xl max-w-7xl w-full mx-auto">
+        <!-- Top 5 Metric Cards -->
+        <section aria-label="آمار کلیدی مطالعه" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-gutter-md items-stretch">
+          <!-- Card 1: Today's Study Hours -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full rounded-lg bg-surface-container/80 backdrop-blur-md border border-outline-variant p-gutter-lg shadow-xl shadow-midnight-bg/50 flex flex-col justify-between gap-gutter-md">
+            <header class="flex items-center justify-between gap-gutter-sm">
+              <h2 data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface-muted">ساعات مطالعه امروز</h2>
+              <div class="w-9 h-9 rounded-md bg-primary-container/70 text-on-primary-container flex items-center justify-center shrink-0">
+                <i data-lucide="clock" class="w-4 h-4"></i>
+              </div>
+            </header>
+            <div class="flex flex-col gap-gutter-xs">
+              <p data-design-text-token="headline-lg" class="font-headline text-headline-lg text-crisp-white tabular-nums">۶:۳۰ ساعت</p>
+              <span data-design-text-token="label-md" class="font-label text-label-md text-success-text tabular-nums">+۱۸٪ نسبت به دیروز</span>
+            </div>
+          </article>
+
+          <!-- Card 2: Weekly Total Hours -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full rounded-lg bg-surface-container/80 backdrop-blur-md border border-outline-variant p-gutter-lg shadow-xl shadow-midnight-bg/50 flex flex-col justify-between gap-gutter-md">
+            <header class="flex items-center justify-between gap-gutter-sm">
+              <h2 data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface-muted">مجموع ساعات هفتگی</h2>
+              <div class="w-9 h-9 rounded-md bg-secondary-container text-on-secondary-container flex items-center justify-center shrink-0">
+                <i data-lucide="hourglass" class="w-4 h-4"></i>
+              </div>
+            </header>
+            <div class="flex flex-col gap-gutter-xs">
+              <p data-design-text-token="headline-lg" class="font-headline text-headline-lg text-crisp-white tabular-nums">۳۸:۴۵ ساعت</p>
+              <span data-design-text-token="label-md" class="font-label text-label-md text-sky tabular-nums">از هدف ۴۵ ساعت</span>
+            </div>
+          </article>
+
+          <!-- Card 3: Tests Completed -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full rounded-lg bg-surface-container/80 backdrop-blur-md border border-outline-variant p-gutter-lg shadow-xl shadow-midnight-bg/50 flex flex-col justify-between gap-gutter-md">
+            <header class="flex items-center justify-between gap-gutter-sm">
+              <h2 data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface-muted">تست‌های انجام‌شده</h2>
+              <div class="w-9 h-9 rounded-md bg-tertiary-container/80 text-on-tertiary-container flex items-center justify-center shrink-0">
+                <i data-lucide="check-square" class="w-4 h-4"></i>
+              </div>
+            </header>
+            <div class="flex flex-col gap-gutter-xs">
+              <p data-design-text-token="headline-lg" class="font-headline text-headline-lg text-crisp-white tabular-nums">۴۸۵ تست</p>
+              <span data-design-text-token="label-md" class="font-label text-label-md text-success-text tabular-nums">۷۸٪ پاسخ صحیح</span>
+            </div>
+          </article>
+
+          <!-- Card 4: Plan Execution % -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full rounded-lg bg-surface-container/80 backdrop-blur-md border border-outline-variant p-gutter-lg shadow-xl shadow-midnight-bg/50 flex flex-col justify-between gap-gutter-md">
+            <header class="flex items-center justify-between gap-gutter-sm">
+              <h2 data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface-muted">درصد اجرای برنامه</h2>
+              <div class="w-9 h-9 rounded-md bg-success/20 text-success-text flex items-center justify-center shrink-0">
+                <i data-lucide="trending-up" class="w-4 h-4"></i>
+              </div>
+            </header>
+            <div class="flex flex-col gap-gutter-xs">
+              <p data-design-text-token="headline-lg" class="font-headline text-headline-lg text-crisp-white tabular-nums">۸۶٪</p>
+              <div class="w-full h-1.5 rounded-full bg-surface-container-low overflow-hidden">
+                <div class="h-full w-[86%] rounded-full bg-primary"></div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 5: Remaining Tasks -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full rounded-lg bg-surface-container/80 backdrop-blur-md border border-outline-variant p-gutter-lg shadow-xl shadow-midnight-bg/50 flex flex-col justify-between gap-gutter-md">
+            <header class="flex items-center justify-between gap-gutter-sm">
+              <h2 data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface-muted">وظایف باقی‌مانده</h2>
+              <div class="w-9 h-9 rounded-md bg-warning/20 text-warning-text flex items-center justify-center shrink-0">
+                <i data-lucide="list-todo" class="w-4 h-4"></i>
+              </div>
+            </header>
+            <div class="flex flex-col gap-gutter-xs">
+              <p data-design-text-token="headline-lg" class="font-headline text-headline-lg text-crisp-white tabular-nums">۳ فعالیت</p>
+              <span data-design-text-token="label-md" class="font-label text-label-md text-warning-text">تا پایان امروز</span>
+            </div>
+          </article>
+        </section>
+
+        <!-- Main Grid: Weekly Trend Chart + Counselor Messages -->
+        <section class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-stretch">
+          <!-- Weekly Study Trend Chart (8 cols) -->
+          <article class="lg:col-span-8 h-full rounded-lg bg-surface-container/80 backdrop-blur-md border border-outline-variant p-gutter-lg flex flex-col justify-between gap-gutter-lg">
+            <header class="flex flex-wrap items-center justify-between gap-gutter-sm">
+              <div class="flex flex-col gap-gutter-xs">
+                <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-crisp-white">نمودار روند مطالعه هفتگی</h2>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted">مقایسه ساعات مطالعه واقعی با هدف روزانه (ساعت)</p>
+              </div>
+              <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-secondary text-on-secondary-container border border-outline-variant font-label text-label-md tabular-nums">
+                <span data-design-text-token="label-md">میانگین روزانه: ۶:۲۷</span>
+              </span>
+            </header>
+
+            <!-- Crisp SVG Chart -->
+            <div class="w-full pt-gutter-sm">
+              <svg viewBox="0 0 680 220" class="w-full h-auto overflow-visible" role="img" aria-label="نمودار روند مطالعه هفتگی از شنبه تا جمعه">
+                <defs>
+                  <linearGradient id="studyAreaGrad" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#339BFB" stop-opacity="0.35"></stop>
+                    <stop offset="100%" stop-color="#2563EB" stop-opacity="0.0"></stop>
+                  </linearGradient>
+                </defs>
+                <!-- Horizontal Gridlines -->
+                <line x1="40" y1="30" x2="660" y2="30" stroke="#2B303E" stroke-dasharray="4 4"></line>
+                <line x1="40" y1="75" x2="660" y2="75" stroke="#2B303E" stroke-dasharray="4 4"></line>
+                <line x1="40" y1="120" x2="660" y2="120" stroke="#2B303E" stroke-dasharray="4 4"></line>
+                <line x1="40" y1="165" x2="660" y2="165" stroke="#2B303E"></line>
+
+                <!-- Y Axis Labels -->
+                <text x="15" y="34" fill="#A6ABBD" font-size="11" font-family="Vazirmatn">۱۰</text>
+                <text x="15" y="79" fill="#A6ABBD" font-size="11" font-family="Vazirmatn">۷.۵</text>
+                <text x="15" y="124" fill="#A6ABBD" font-size="11" font-family="Vazirmatn">۵</text>
+                <text x="15" y="169" fill="#A6ABBD" font-size="11" font-family="Vazirmatn">۲.۵</text>
+
+                <!-- Area Fill (RTL: Saturday on right -> Friday on left) -->
+                <path d="M 620 82 L 525 58 L 430 70 L 335 45 L 240 64 L 145 50 L 55 110 L 55 165 L 620 165 Z" fill="url(#studyAreaGrad)"></path>
+                <!-- Line -->
+                <path d="M 620 82 L 525 58 L 430 70 L 335 45 L 240 64 L 145 50 L 55 110" fill="none" stroke="#339BFB" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path>
+
+                <!-- Data Points & Values -->
+                <circle cx="620" cy="82" r="5" fill="#080D1A" stroke="#339BFB" stroke-width="2.5"></circle>
+                <text x="620" y="70" text-anchor="middle" fill="#F1F5F9" font-size="11" font-family="Vazirmatn">۶.۰</text>
+
+                <circle cx="525" cy="58" r="5" fill="#080D1A" stroke="#339BFB" stroke-width="2.5"></circle>
+                <text x="525" y="46" text-anchor="middle" fill="#F1F5F9" font-size="11" font-family="Vazirmatn">۷.۲</text>
+
+                <circle cx="430" cy="70" r="5" fill="#080D1A" stroke="#339BFB" stroke-width="2.5"></circle>
+                <text x="430" y="58" text-anchor="middle" fill="#F1F5F9" font-size="11" font-family="Vazirmatn">۶.۵</text>
+
+                <circle cx="335" cy="45" r="6" fill="#2563EB" stroke="#FFFFFF" stroke-width="2.5"></circle>
+                <text x="335" y="31" text-anchor="middle" fill="#FFFFFF" font-size="12" font-weight="700" font-family="Vazirmatn">۸.۰</text>
+
+                <circle cx="240" cy="64" r="5" fill="#080D1A" stroke="#339BFB" stroke-width="2.5"></circle>
+                <text x="240" y="52" text-anchor="middle" fill="#F1F5F9" font-size="11" font-family="Vazirmatn">۶.۸</text>
+
+                <circle cx="145" cy="50" r="5" fill="#080D1A" stroke="#339BFB" stroke-width="2.5"></circle>
+                <text x="145" y="38" text-anchor="middle" fill="#F1F5F9" font-size="11" font-family="Vazirmatn">۷.۵</text>
+
+                <circle cx="55" cy="110" r="5" fill="#080D1A" stroke="#620A9A" stroke-width="2.5"></circle>
+                <text x="55" y="98" text-anchor="middle" fill="#A6ABBD" font-size="11" font-family="Vazirmatn">آزمون</text>
+
+                <!-- X Axis Day Labels -->
+                <text x="620" y="195" text-anchor="middle" fill="#A6ABBD" font-size="12" font-family="Vazirmatn">شنبه</text>
+                <text x="525" y="195" text-anchor="middle" fill="#A6ABBD" font-size="12" font-family="Vazirmatn">یکشنبه</text>
+                <text x="430" y="195" text-anchor="middle" fill="#A6ABBD" font-size="12" font-family="Vazirmatn">دوشنبه</text>
+                <text x="335" y="195" text-anchor="middle" fill="#339BFB" font-size="12" font-weight="600" font-family="Vazirmatn">سه‌شنبه</text>
+                <text x="240" y="195" text-anchor="middle" fill="#A6ABBD" font-size="12" font-family="Vazirmatn">چهارشنبه</text>
+                <text x="145" y="195" text-anchor="middle" fill="#A6ABBD" font-size="12" font-family="Vazirmatn">پنجشنبه</text>
+                <text x="55" y="195" text-anchor="middle" fill="#A6ABBD" font-size="12" font-family="Vazirmatn">جمعه</text>
+              </svg>
+            </div>
+          </article>
+
+          <!-- Counselor Messages (4 cols) -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="lg:col-span-4 h-full rounded-lg bg-surface-container/80 backdrop-blur-md border border-outline-variant p-gutter-lg flex flex-col justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-md">
+              <header class="flex items-center justify-between gap-gutter-sm">
+                <div class="flex items-center gap-gutter-sm">
+                  <i data-lucide="message-square-text" class="w-5 h-5 text-sky"></i>
+                  <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-crisp-white">پیام‌های جدید مشاور</h2>
+                </div>
+                <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" class="inline-flex items-center justify-center min-w-[24px] h-6 px-gutter-sm rounded-full bg-primary text-on-primary font-label text-label-md tabular-nums">۲</span>
+              </header>
+
+              <div class="flex flex-col gap-gutter-sm">
+                <div class="rounded-md bg-surface-container-low border border-outline-variant p-gutter-md flex flex-col gap-gutter-xs">
+                  <div class="flex items-center justify-between gap-gutter-sm">
+                    <span data-design-text-token="label-md" class="font-label text-label-md text-sky">دکتر مهران کاظمی</span>
+                    <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-muted">امروز، ۱۰:۱۵</span>
+                  </div>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface">روند تست‌زنی زیست دهم عالی بود. امشب ۲۰ تست زمان‌دار از فصل گوارش اضافه کردم.</p>
+                </div>
+
+                <div class="rounded-md bg-surface-container-low border border-outline-variant p-gutter-md flex flex-col gap-gutter-xs">
+                  <div class="flex items-center justify-between gap-gutter-sm">
+                    <span data-design-text-token="label-md" class="font-label text-label-md text-sky">بازخورد گزارش دیروز</span>
+                    <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-muted">دیروز، ۲۱:۴۰</span>
+                  </div>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted">پاسخ‌برگ فیزیک بررسی شد؛ دقت محاسباتی در مبحث شتاب ثابت بهتر شده است.</p>
+                </div>
+              </div>
+            </div>
+
+            <footer class="pt-gutter-sm border-t border-outline-variant flex items-center justify-between gap-gutter-sm">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-muted">ارسال فایل یا کارنامه</span>
+              <a href="../daily-report/DailyReport.html" class="inline-flex items-center gap-gutter-xs text-sky hover:text-crisp-white font-label text-label-lg transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">ثبت پاسخ و فایل</span>
+                <i data-lucide="chevron-left" class="w-4 h-4"></i>
+              </a>
+            </footer>
+          </article>
+        </section>
+
+        <!-- Today's Schedule + Completed vs Remaining -->
+        <section class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-stretch">
+          <!-- Today's Program (5 cols) -->
+          <article class="lg:col-span-5 h-full rounded-lg bg-surface-container/80 backdrop-blur-md border border-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+            <header class="flex items-center justify-between gap-gutter-sm">
+              <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-crisp-white">برنامه امروز</h2>
+              <a href="../weekly-schedule/WeeklySchedule.html" class="text-sky hover:text-crisp-white font-label text-label-md transition-colors duration-state-change">
+                <span data-design-text-token="label-md">مشاهده کل هفته</span>
+              </a>
+            </header>
+
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="rounded-md bg-surface-container-low border border-outline-variant p-gutter-md flex items-center justify-between gap-gutter-sm">
+                <div class="flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="title-md" class="font-title text-title-md text-crisp-white">زیست‌شناسی دوازدهم</span>
+                  <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted">فصل ۱: مولکول‌های اطلاعاتی • مطالعه تشریحی</span>
+                </div>
+                <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-muted tabular-nums shrink-0">۰۸:۰۰ - ۱۰:۰۰</span>
+              </div>
+
+              <div class="rounded-md bg-surface-container-low border border-outline-variant p-gutter-md flex items-center justify-between gap-gutter-sm">
+                <div class="flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="title-md" class="font-title text-title-md text-crisp-white">شیمی یازدهم</span>
+                  <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted">استوکیومتری و بازده درصدی • تست آموزشی</span>
+                </div>
+                <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-muted tabular-nums shrink-0">۱۰:۳۰ - ۱۲:۳۰</span>
+              </div>
+
+              <div class="rounded-md bg-surface-container-low border border-primary/40 p-gutter-md flex items-center justify-between gap-gutter-sm">
+                <div class="flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="title-md" class="font-title text-title-md text-crisp-white">فیزیک دوازدهم</span>
+                  <span data-design-text-token="body-md" class="font-body text-body-md text-sky">حرکت‌شناسی — نمودار مکان-زمان • تست زمان‌دار</span>
+                </div>
+                <span data-design-text-token="label-md" class="font-label text-label-md text-sky tabular-nums shrink-0">۱۶:۰۰ - ۱۷:۳۰</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Completed Activities (3.5 -> 4 cols) -->
+          <article class="lg:col-span-4 h-full rounded-lg bg-surface-container/80 backdrop-blur-md border border-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+            <header class="flex items-center justify-between gap-gutter-sm">
+              <div class="flex items-center gap-gutter-sm min-w-0">
+                <i data-lucide="check-circle-2" class="w-5 h-5 text-success-text shrink-0"></i>
+                <h2 data-design-text-token="title-md" class="font-title text-title-md text-crisp-white">فعالیت‌های انجام‌شده</h2>
+              </div>
+              <span data-component-id="badge-success" data-component-type="badge" data-component-variant="success" class="shrink-0 px-gutter-sm py-gutter-xs rounded-full bg-success/20 text-success-text font-label text-label-md tabular-nums">۴ مورد</span>
+            </header>
+
+            <ul class="flex flex-col gap-gutter-sm">
+              <li class="flex items-center justify-between gap-gutter-sm py-gutter-xs border-b border-outline-variant">
+                <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface">زیست دوازدهم — مطالعه تشریحی</span>
+                <span data-design-text-token="label-md" class="font-label text-label-md text-success-text tabular-nums">۲:۰۰ ساعت</span>
+              </li>
+              <li class="flex items-center justify-between gap-gutter-sm py-gutter-xs border-b border-outline-variant">
+                <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface">شیمی یازدهم — ۴۵ تست آموزشی</span>
+                <span data-design-text-token="label-md" class="font-label text-label-md text-success-text tabular-nums">۲:۰۰ ساعت</span>
+              </li>
+              <li class="flex items-center justify-between gap-gutter-sm py-gutter-xs border-b border-outline-variant">
+                <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface">ریاضی تجربی — مرور تابع</span>
+                <span data-design-text-token="label-md" class="font-label text-label-md text-success-text tabular-nums">۱:۳۰ ساعت</span>
+              </li>
+              <li class="flex items-center justify-between gap-gutter-sm py-gutter-xs">
+                <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface">ادبیات فارسی — قرابت معنایی</span>
+                <span data-design-text-token="label-md" class="font-label text-label-md text-success-text tabular-nums">۱:۰۰ ساعت</span>
+              </li>
+            </ul>
+          </article>
+
+          <!-- Remaining Activities (3 cols) -->
+          <article class="lg:col-span-3 h-full rounded-lg bg-surface-container/80 backdrop-blur-md border border-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+            <header class="flex items-center justify-between gap-gutter-sm">
+              <div class="flex items-center gap-gutter-sm">
+                <i data-lucide="circle-dashed" class="w-5 h-5 text-warning-text"></i>
+                <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-crisp-white">باقی‌مانده</h2>
+              </div>
+              <span data-component-id="badge-warning" data-component-type="badge" data-component-variant="warning" class="px-gutter-sm py-gutter-xs rounded-full bg-warning/20 text-warning-text font-label text-label-md tabular-nums">۳ مورد</span>
+            </header>
+
+            <ul class="flex flex-col gap-gutter-sm">
+              <li class="rounded-md bg-surface-container-low border border-outline-variant p-gutter-sm flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg text-crisp-white">فیزیک دوازدهم</span>
+                <span data-design-text-token="label-md" class="font-label text-label-md text-warning-text">۳۰ تست زمان‌دار • ۹۰ دقیقه</span>
+              </li>
+              <li class="rounded-md bg-surface-container-low border border-outline-variant p-gutter-sm flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg text-crisp-white">زیست دهم (گوارش)</span>
+                <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-muted">۲۰ تست زمان‌دار • ۴۵ دقیقه</span>
+              </li>
+              <li class="rounded-md bg-surface-container-low border border-outline-variant p-gutter-sm flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg text-crisp-white">زبان انگلیسی</span>
+                <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-muted">جمع‌بندی لغات • ۳۰ دقیقه</span>
+              </li>
+            </ul>
+          </article>
+        </section>
+      </main>
+    </div>
+  </div>
+
+
+</body></html>

@@ -1,0 +1,343 @@
+<!DOCTYPE html><html lang="fa" dir="rtl"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>مدیریت کاربران و نقش‌ها — گاماج | گروه آموزشی مشاوره‌ای جوادیان</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="9b6d1b969f84b710===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'electric-blue': '#2563EB',
+        'sky-blue': '#339BFB',
+        'deep-navy': '#172554',
+        'royal-purple': '#620A9A',
+        'midnight-bg': '#080D1A',
+        'crisp-white': '#FFFFFF',
+        'slate-light': '#F1F5F9',
+        'primary': '#2563EB',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#002A78',
+        'on-primary-container': '#DBE1FF',
+        'secondary': '#172554',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#202D5D',
+        'on-secondary-container': '#DCE1FF',
+        'tertiary': '#620A9A',
+        'on-tertiary': '#FFFFFF',
+        'tertiary-container': '#4C007B',
+        'on-tertiary-container': '#F2DAFF',
+        'sky': '#339BFB',
+        'on-sky': '#001C37',
+        'surface': '#080D1A',
+        'on-surface': '#F1F5F9',
+        'surface-container-low': '#0F1526',
+        'on-surface-container-low': '#F1F5F9',
+        'surface-container': '#161B29',
+        'on-surface-container': '#F1F5F9',
+        'surface-container-high': '#1E2538',
+        'on-surface-container-high': '#FFFFFF',
+        'on-surface-muted': '#A6ABBD',
+        'outline': '#424656',
+        'outline-variant': '#2B303E',
+        'success': '#16A34A',
+        'on-success': '#002109',
+        'success-text': '#43C265',
+        'warning': '#F59E0B',
+        'on-warning': '#2A1700',
+        'warning-text': '#FFB95F',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-text': '#FF897D',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        '2xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Vazirmatn"', 'sans-serif'],
+        'headline': ['"Vazirmatn"', 'sans-serif'],
+        'title': ['"Vazirmatn"', 'sans-serif'],
+        'body': ['"Vazirmatn"', 'sans-serif'],
+        'label': ['"Vazirmatn"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '48px', letterSpacing: '0px', fontWeight: '800' }],
+        'display-lg-mobile': ['28px', { lineHeight: '38px', letterSpacing: '0px', fontWeight: '800' }],
+        'headline-lg': ['28px', { lineHeight: '38px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['15px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300..900&amp;display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script>document.addEventListener('DOMContentLoaded', () => lucide.createIcons());</script>
+  <style>[hidden] { display: none !important; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-primary selection:text-on-primary">
+  <div class="relative min-h-screen w-full flex flex-col lg:flex-row">
+    <div aria-hidden="true" class="pointer-events-none fixed inset-0 overflow-hidden">
+      <img src="https://lh3.googleusercontent.com/aida/ALJJyrCk8C1qjydN40uc0ErPixOm_zdnsrlur7cdlPielbc-nh6KdRGaz6NuZp-DPVBYXxhV-erbCJJ8yfCmZfbzwEmxzkm16peNdfMS8TMkAUxIQf6SVuYuem-jdAMP1DUdh590hcAIOj4ysGPzeE1zbPIUvniXvNFaqlHhejMPK1BzPfkpEVjmnRxxDPcB1JE09-S9QOabie2eiDYDjq22T52sRO9vxbWNVD-STwYtMJmv3IzHYgoc_4Wa" alt class="w-full h-full object-cover opacity-30" data-stitch-original-src="e35db3d3428fc1e8===../../images/gamaj_dark_bg.jpg">
+      <div class="absolute inset-0 bg-surface/70"></div>
+    </div>
+
+    <!-- Persistent Admin Sidebar (Shell Parity) -->
+    <aside class="relative z-20 w-full lg:w-72 shrink-0 bg-surface-container-low/95 backdrop-blur-xl border-b lg:border-b-0 lg:border-l border-outline-variant p-gutter-lg flex flex-col justify-between gap-gutter-lg min-h-fit lg:min-h-screen">
+      <div class="flex flex-col gap-gutter-xl">
+        <div class="flex items-center gap-gutter-sm">
+          <div class="w-10 h-10 rounded-md bg-crisp-white p-1 flex items-center justify-center shadow-lg shadow-tertiary/25 shrink-0">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrContXszn7XnVrQ609g0ThM55R0v497pBpSJuD7eTxmgrQfWlp5vtYoemFI52ZHhHj1hbf_ZnKsRxMftw9R6ZamWMXK_AQQ1JIdGCmNAfwUW5wucl3fhvRjObU7IolZG9Y9l6n5vWcpXY_UmuCYdsbuHS7Pfz2bwaIqnMrCY9cEV8ufjIM37AuUsBbAWUb20KlIuf1hjEXGSqrsNrfepzhlaNnv0zCvxavixCGCO1pLrMjmXgFiCqRNI0z5" alt="لوگوی گاماج" class="w-full h-full object-contain" data-stitch-original-src="f5aca0fadf6fedcd===../../uploads/gamaj-graduation-emblem-718395.png">
+          </div>
+          <div class="flex flex-col">
+            <span data-design-text-token="title-md" class="font-title text-title-md text-crisp-white">گاماج — پنل مدیر</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md text-on-tertiary-container">گروه آموزشی مشاوره‌ای جوادیان</span>
+          </div>
+        </div>
+
+        <nav aria-label="منوی پنل مدیریت" class="flex flex-col gap-gutter-xs">
+          <a href="../admin-dashboard/AdminDashboard.html" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm min-h-11 rounded text-on-surface-muted hover:bg-surface-container hover:text-crisp-white font-label text-label-lg transition-colors duration-state-change">
+            <i data-lucide="layout-dashboard" class="w-5 h-5"></i>
+            <span data-design-text-token="label-lg">داشبورد مدیریت</span>
+          </a>
+          <a href="../admin-cms/AdminCms.html" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm min-h-11 rounded text-on-surface-muted hover:bg-surface-container hover:text-crisp-white font-label text-label-lg transition-colors duration-state-change">
+            <i data-lucide="file-edit" class="w-5 h-5"></i>
+            <span data-design-text-token="label-lg">مدیریت محتوای سایت</span>
+          </a>
+          <a href="../admin-users/AdminUsers.html" aria-current="page" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm min-h-11 rounded bg-secondary text-on-secondary border border-primary/40 font-label text-label-lg">
+            <i data-lucide="users" class="w-5 h-5 text-sky"></i>
+            <span data-design-text-token="label-lg">مدیریت کاربران و نقش‌ها</span>
+          </a>
+          <a href="../admin-permissions/AdminPermissions.html" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm min-h-11 rounded text-on-surface-muted hover:bg-surface-container hover:text-crisp-white font-label text-label-lg transition-colors duration-state-change">
+            <i data-lucide="shield-check" class="w-5 h-5"></i>
+            <span data-design-text-token="label-lg">مدیریت دسترسی‌ها</span>
+          </a>
+          <a href="../admin-audit-log/AdminAuditLog.html" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm min-h-11 rounded text-on-surface-muted hover:bg-surface-container hover:text-crisp-white font-label text-label-lg transition-colors duration-state-change">
+            <i data-lucide="history" class="w-5 h-5"></i>
+            <span data-design-text-token="label-lg">تاریخچه تغییرات</span>
+          </a>
+        </nav>
+      </div>
+
+      <div class="flex flex-col gap-gutter-md pt-gutter-md border-t border-outline-variant">
+        <div class="rounded-lg bg-surface-container/80 border border-outline-variant p-gutter-md flex items-center gap-gutter-sm">
+          <div class="w-10 h-10 rounded-full bg-tertiary-container text-on-tertiary-container flex items-center justify-center font-title text-title-md shrink-0">
+            مک
+          </div>
+          <div class="flex flex-col min-w-0">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg text-crisp-white truncate">مهندس کیانی</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md text-sky truncate">Super Admin</span>
+          </div>
+        </div>
+        <a href="../admin-login/AdminLogin.html" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-xs text-on-surface-muted hover:text-error-text font-label text-label-md transition-colors duration-state-change">
+          <i data-lucide="log-out" class="w-4 h-4"></i>
+          <span data-design-text-token="label-md">خروج از پنل مدیریت</span>
+        </a>
+      </div>
+    </aside>
+
+    <!-- Main Workspace -->
+    <div class="relative z-10 flex-1 flex flex-col min-w-0">
+      <header class="sticky top-0 z-20 bg-surface/80 backdrop-blur-xl border-b border-outline-variant px-gutter-xl py-gutter-md flex flex-wrap items-center justify-between gap-gutter-md">
+        <div class="flex flex-col">
+          <h1 data-design-text-token="headline-md" class="font-headline text-headline-md text-crisp-white">مدیریت کاربران و سطح دسترسی</h1>
+          <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-muted">تعریف کاربران جدید، تخصیص ۴ نقش RBAC و فعال‌سازی مجوزهای اختصاصی</span>
+        </div>
+
+        <button type="button" onclick="openUserModal()" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm min-h-10 rounded bg-primary text-on-primary font-label text-label-lg shadow-lg shadow-primary/25 hover:bg-electric-blue/90 transition-colors duration-state-change">
+          <i data-lucide="user-plus" class="w-4 h-4" aria-hidden="true"></i>
+          <span data-design-text-token="label-lg">ایجاد کاربر جدید</span>
+        </button>
+      </header>
+
+      <main class="flex-1 p-gutter-xl flex flex-col gap-gutter-xl max-w-7xl w-full mx-auto">
+        <!-- 4 RBAC Role Summary Cards -->
+        <section aria-label="سطوح دسترسی سامانه" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-md items-stretch">
+          <article class="h-full rounded-lg bg-surface-container/80 border border-tertiary/40 p-gutter-md flex flex-col gap-gutter-xs">
+            <span data-design-text-token="title-md" class="font-title text-title-md text-on-tertiary-container">Super Admin</span>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted">دسترسی کامل به کاربران، CMS، تنظیمات، واگذاری دسترسی و تاریخچه</p>
+          </article>
+          <article class="h-full rounded-lg bg-surface-container/80 border border-outline-variant p-gutter-md flex flex-col gap-gutter-xs">
+            <span data-design-text-token="title-md" class="font-title text-title-md text-sky">Editor</span>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted">ویرایش متن‌ها، بنرها، صفحات و FAQ (بدون دسترسی به اطلاعات دانش‌آموزان)</p>
+          </article>
+          <article class="h-full rounded-lg bg-surface-container/80 border border-outline-variant p-gutter-md flex flex-col gap-gutter-xs">
+            <span data-design-text-token="title-md" class="font-title text-title-md text-crisp-white">Counselor</span>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted">مدیریت دانش‌آموزان، برنامه هفتگی، بررسی گزارش‌ها و ثبت بازخورد</p>
+          </article>
+          <article class="h-full rounded-lg bg-surface-container/80 border border-outline-variant p-gutter-md flex flex-col gap-gutter-xs">
+            <span data-design-text-token="title-md" class="font-title text-title-md text-success-text">Student</span>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted text-balance">مشاهده برنامه هفتگی، ثبت گزارش روزانه، ارسال تصاویر و پیام مشاور</p>
+          </article>
+        </section>
+
+        <!-- Users Table -->
+        <section class="rounded-lg bg-surface-container/80 backdrop-blur-md border border-outline-variant overflow-hidden shadow-xl shadow-midnight-bg/50">
+          <div class="overflow-x-auto">
+            <table class="w-full text-right border-collapse">
+              <thead>
+                <tr class="bg-surface-container-low border-b border-outline-variant">
+                  <th class="px-gutter-lg py-gutter-md font-label text-label-md text-on-surface-muted">نام کاربر</th>
+                  <th class="px-gutter-lg py-gutter-md font-label text-label-md text-on-surface-muted">نام کاربری</th>
+                  <th class="px-gutter-lg py-gutter-md font-label text-label-md text-on-surface-muted">نقش فعلی</th>
+                  <th class="px-gutter-lg py-gutter-md font-label text-label-md text-on-surface-muted">وضعیت حساب</th>
+                  <th class="px-gutter-lg py-gutter-md font-label text-label-md text-on-surface-muted">مجوزهای ویژه</th>
+                </tr>
+              </thead>
+              <tbody id="users-tbody" class="divide-y divide-outline-variant">
+                <tr>
+                  <td class="px-gutter-lg py-gutter-md font-title text-title-md text-crisp-white">مهندس کیانی</td>
+                  <td class="px-gutter-lg py-gutter-md font-body text-body-md text-on-surface-muted">superadmin</td>
+                  <td class="px-gutter-lg py-gutter-md">
+                    <span class="px-gutter-sm py-gutter-xs rounded-full bg-tertiary-container text-on-tertiary-container font-label text-label-md">Super Admin</span>
+                  </td>
+                  <td class="px-gutter-lg py-gutter-md"><span class="text-success-text font-label text-label-md">فعال</span></td>
+                  <td class="px-gutter-lg py-gutter-md font-label text-label-md text-on-surface-muted">تمام مجوزها</td>
+                </tr>
+                <tr>
+                  <td class="px-gutter-lg py-gutter-md font-title text-title-md text-crisp-white">سارا محمدی</td>
+                  <td class="px-gutter-lg py-gutter-md font-body text-body-md text-on-surface-muted">sara.editor</td>
+                  <td class="px-gutter-lg py-gutter-md">
+                    <select onchange="changeRole(this)" class="rounded bg-surface-container-low border border-outline-variant px-gutter-sm py-gutter-xs font-label text-label-md text-on-surface">
+                      <option value="Editor" selected>Editor</option>
+                      <option value="Counselor">Counselor</option>
+                      <option value="Student">Student</option>
+                      <option value="Super Admin">Super Admin</option>
+                    </select>
+                  </td>
+                  <td class="px-gutter-lg py-gutter-md"><span class="text-success-text font-label text-label-md">فعال</span></td>
+                  <td class="px-gutter-lg py-gutter-md font-label text-label-md text-sky">ویرایش متن‌ها، بنرها</td>
+                </tr>
+                <tr>
+                  <td class="px-gutter-lg py-gutter-md font-title text-title-md text-crisp-white">دکتر مهران کاظمی</td>
+                  <td class="px-gutter-lg py-gutter-md font-body text-body-md text-on-surface-muted">dr.kazemi</td>
+                  <td class="px-gutter-lg py-gutter-md">
+                    <select onchange="changeRole(this)" class="rounded bg-surface-container-low border border-outline-variant px-gutter-sm py-gutter-xs font-label text-label-md text-on-surface">
+                      <option value="Counselor" selected>Counselor</option>
+                      <option value="Editor">Editor</option>
+                      <option value="Student">Student</option>
+                      <option value="Super Admin">Super Admin</option>
+                    </select>
+                  </td>
+                  <td class="px-gutter-lg py-gutter-md"><span class="text-success-text font-label text-label-md">فعال</span></td>
+                  <td class="px-gutter-lg py-gutter-md font-label text-label-md text-on-surface-muted">مشاوره و برنامه‌ریزی</td>
+                </tr>
+                <tr>
+                  <td class="px-gutter-lg py-gutter-md font-title text-title-md text-crisp-white">امیرحسین رضایی</td>
+                  <td class="px-gutter-lg py-gutter-md font-body text-body-md text-on-surface-muted">amirhossein.r</td>
+                  <td class="px-gutter-lg py-gutter-md">
+                    <select onchange="changeRole(this)" class="rounded bg-surface-container-low border border-outline-variant px-gutter-sm py-gutter-xs font-label text-label-md text-on-surface">
+                      <option value="Student" selected>Student</option>
+                      <option value="Counselor">Counselor</option>
+                      <option value="Editor">Editor</option>
+                    </select>
+                  </td>
+                  <td class="px-gutter-lg py-gutter-md"><span class="text-success-text font-label text-label-md">فعال</span></td>
+                  <td class="px-gutter-lg py-gutter-md font-label text-label-md text-on-surface-muted">ثبت گزارش و فایل</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <!-- Create User Modal -->
+  <div id="user-modal" hidden class="fixed inset-0 z-50 bg-surface/80 backdrop-blur-md flex items-center justify-center p-gutter-lg" role="dialog" aria-modal="true">
+    <form onsubmit="addUser(event)" class="w-full max-w-lg rounded-lg bg-surface-container border border-outline-variant p-gutter-xl shadow-2xl flex flex-col gap-gutter-md">
+      <header class="flex items-center justify-between border-b border-outline-variant pb-gutter-sm">
+        <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-crisp-white">ایجاد کاربر آزمایشی جدید</h3>
+        <button type="button" onclick="closeUserModal()" class="w-8 h-8 rounded bg-surface-container-low text-on-surface flex items-center justify-center">
+          <i data-lucide="x" class="w-4 h-4"></i>
+        </button>
+      </header>
+      <label class="flex flex-col gap-gutter-xs">
+        <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">نام و نام خانوادگی</span>
+        <input id="new-user-name" type="text" required placeholder="مثال: نیما فرهادی" class="rounded bg-surface-container-low border border-outline-variant px-gutter-md py-gutter-sm min-h-11 font-body text-body-md text-on-surface">
+      </label>
+      <label class="flex flex-col gap-gutter-xs">
+        <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">نام کاربری</span>
+        <input id="new-user-handle" type="text" required placeholder="nima.f" class="rounded bg-surface-container-low border border-outline-variant px-gutter-md py-gutter-sm min-h-11 font-body text-body-md text-on-surface">
+      </label>
+      <label class="flex flex-col gap-gutter-xs">
+        <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">تعیین نقش (RBAC)</span>
+        <select id="new-user-role" class="rounded bg-surface-container-low border border-outline-variant px-gutter-md py-gutter-sm min-h-11 font-body text-body-md text-on-surface">
+          <option value="Student">Student (دانش‌آموز)</option>
+          <option value="Counselor">Counselor (مشاور)</option>
+          <option value="Editor">Editor (ویرایشگر محتوا)</option>
+          <option value="Super Admin">Super Admin (مدیر کل)</option>
+        </select>
+      </label>
+      <footer class="flex items-center justify-end gap-gutter-sm pt-gutter-sm">
+        <button type="button" onclick="closeUserModal()" class="px-gutter-lg py-gutter-sm min-h-10 rounded bg-surface-container-low border border-outline-variant font-label text-label-lg text-on-surface">انصراف</button>
+        <button type="submit" class="px-gutter-lg py-gutter-sm min-h-10 rounded bg-primary text-on-primary font-label text-label-lg">ثبت کاربر</button>
+      </footer>
+    </form>
+  </div>
+
+  <script>
+    function openUserModal() { document.getElementById('user-modal').removeAttribute('hidden'); }
+    function closeUserModal() { document.getElementById('user-modal').setAttribute('hidden', ''); }
+    function changeRole(sel) {
+      sel.classList.add('border-primary');
+    }
+    function addUser(e) {
+      e.preventDefault();
+      const name = document.getElementById('new-user-name').value;
+      const handle = document.getElementById('new-user-handle').value;
+      const role = document.getElementById('new-user-role').value;
+      const tr = document.createElement('tr');
+      tr.innerHTML = `<td class="px-gutter-lg py-gutter-md font-title text-title-md text-crisp-white">${name}</td>
+        <td class="px-gutter-lg py-gutter-md font-body text-body-md text-on-surface-muted">${handle}</td>
+        <td class="px-gutter-lg py-gutter-md"><span class="px-gutter-sm py-gutter-xs rounded-full bg-primary-container text-on-primary-container font-label text-label-md">${role}</span></td>
+        <td class="px-gutter-lg py-gutter-md"><span class="text-success-text font-label text-label-md">فعال</span></td>
+        <td class="px-gutter-lg py-gutter-md font-label text-label-md text-sky">کاربر جدید (آزمایشی)</td>`;
+      document.getElementById('users-tbody').appendChild(tr);
+      closeUserModal();
+      e.target.reset();
+    }
+  </script>
+
+
+</body></html>
